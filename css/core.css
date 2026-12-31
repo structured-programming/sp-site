@@ -2934,3 +2934,16 @@ pre, pre code, code, kbd, samp,
   font-feature-settings: "liga" 0, "clig" 0, "calt" 0, "dlig" 0 !important;
   font-kerning: none;
 }
+
+/* --- LTR isolation inside Arabic (RTL) sentences -------------------------
+   Latin tokens, English halves and code were laid out with the inherited
+   rtl direction, which reorders them on screen ("bit8-", ";input",
+   "expbreososleioann-"). Give every Latin unit its own LTR isolate so the
+   surrounding Arabic keeps its order and the token keeps its own. */
+.en, .seq, .mono, .ltr, code, bdi, kbd, samp, .gloss-def, .gloss-en, [lang="en"] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* the English definition inside a glossary row is a full LTR sentence */
+.gloss-def { display: inline; text-align: left; }
