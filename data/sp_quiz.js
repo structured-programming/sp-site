@@ -16,6 +16,19 @@
     }
     return a;
   }
+  /* The bank carries the chapter's Arabic title only, so in English mode the chip would show Arabic.
+     These are the chapter pages' own English headers (the h1 of ch01..ch08); guard_header.py already
+     holds each chapter's English header to its own chapter number and to no other chapter. */
+  var CH_EN = {
+    'ch-01': 'Introduction to C++ Programming',
+    'ch-02': 'Elementary Programming',
+    'ch-03': 'Selections',
+    'ch-04': 'Mathematical Functions, Characters and Strings',
+    'ch-05': 'Loops',
+    'ch-06': 'Functions',
+    'ch-07': 'Single-Dimensional Arrays and CStrings',
+    'ch-08': 'Multidimensional Arrays'
+  };
   function mount(host, title) {
     if (!host || host.getAttribute('data-sp-quiz')) return;
     var qs = bank();
@@ -39,7 +52,8 @@
       host.innerHTML =
         '<div class="spq"><div class="spq-bar">' +
         '<span class="spq-count" dir="ltr">' + '\u2066' + (at + 1) + ' / ' + pick.length + '\u2069' + '</span>' +
-        '<span class="spq-ch">' + esc(q.chAr) + '</span></div>' +
+        '<span class="spq-ch"><span class="ar">' + esc(q.chAr) + '</span>' +
+        '<span class="en">' + esc(CH_EN[q.ch] || q.ch) + '</span></span></div>' +
         '<p class="spq-q"><span class="ar">' + esc(q.qAr) + '</span><span class="en">' + esc(q.qEn) + '</span></p>' +
         '<div class="spq-a" hidden><span class="ar">' + esc(q.aAr) + '</span><span class="en">' + esc(q.aEn) + '</span></div>' +
         '<div class="spq-btns">' +
@@ -82,13 +96,16 @@
       '<span class="ar">ابدأ</span><span class="en">Start</span></button></div>';
   }
   function boot() {
+    // the drill names where its questions come from and how many there are, so the count on the page
+    // is the bank's own count and not a number written by hand into the text.
+    var n = bank().length, take = Math.min(10, n);
     mount(document.getElementById('quiz-setup'), {
-      ar: 'اختبار قصير: عشرة أسئلة من أسئلة امتحانات الفصول المبنية، تقيّم نفسك بعد كل إجابة.',
-      en: 'A short drill: ten questions from the built chapters\' exam questions, self-scored as you go.'
+      ar: 'اختبار قصير: ' + take + ' أسئلة من بنك الموقع اللي فيه ' + n + ' سؤال، تقيّم نفسك بعد كل إجابة.',
+      en: 'A short drill: ' + take + ' questions from the site bank of ' + n + ', self-scored as you go.'
     });
     mount(document.getElementById('sim-box'), {
-      ar: 'محاكاة قصيرة: عشرة أسئلة عشوائية من الفصول المبنية، تقيّم نفسك بعد كل إجابة.',
-      en: 'A short simulation: ten random questions from the built chapters, self-scored as you go.'
+      ar: 'محاكاة قصيرة: ' + take + ' أسئلة عشوائية من بنك الموقع اللي فيه ' + n + ' سؤال، تقيّم نفسك بعد كل إجابة.',
+      en: 'A short simulation: ' + take + ' random questions from the site bank of ' + n + ', self-scored as you go.'
     });
   }
   /* the engine renders a page's markup on navigation, so mount after every go() */
