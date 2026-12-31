@@ -1,0 +1,2000 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" data-theme="graphite" data-lang="ar"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="generator" content="Seniors Technology subject template v1.0">
+<meta name="theme-color" content="#11161C">
+<title>البرمجة الهيكلية · Structured Programming | Seniors Technology</title>
+<link rel="stylesheet" href="css/core.css">
+</head>
+<body>
+<div class="shell">
+<aside class="rail"><button type="button" class="logo" data-go="links" title="Seniors Technology" aria-label="Seniors Technology"></button><button type="button" class="dot" data-go="home" title="الرئيسية" aria-label="الرئيسية"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"></path><path d="M5.5 9.5V21h13V9.5"></path></svg></button><button type="button" class="dot" data-go="ch-01" title="مقدمة في برمجة ++C">1</button><button type="button" class="dot" data-go="ch-02" title="البرمجة الأولية">2</button><button type="button" class="dot" data-go="ch-03" title="جمل الاختيار">3</button><button type="button" class="dot" data-go="ch-04" title="الدوال الرياضية والحروف والنصوص">4</button><button type="button" class="dot" data-go="ch-05" title="الحلقات التكرارية">5</button><button type="button" class="dot" data-go="ch-06" title="الدوال">6</button><button type="button" class="dot" data-go="ch-07" title="المصفوفات أحادية البعد والسلاسل">7</button><button type="button" class="dot" data-go="ch-08" title="المصفوفات متعددة الأبعاد">8</button><button type="button" class="dot gone" data-go="ch-09" disabled aria-disabled="true" title="الكائنات والفئات — محذوف">9</button><div class="sep"></div><button type="button" class="ico" data-go="exam" title="الامتحانات والمحاكاة" aria-label="الامتحانات والمحاكاة"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L20 8l-4-4L4 16v4z"></path><path d="M14 6l4 4"></path></svg></button><button type="button" class="ico" data-go="notes" title="الملخص" aria-label="الملخص"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h11l3 3v15H5z"></path><path d="M8 9h8M8 13h8M8 17h5"></path></svg></button><button type="button" class="ico" data-go="review" title="أسئلة الشابتر" aria-label="أسئلة الشابتر"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"></path><path d="M19 18v3H6.5A2.5 2.5 0 0 1 4 18.5"></path></svg></button><button type="button" class="ico" data-go="mistakes" title="أخطائي" aria-label="أخطائي"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><button type="button" class="ico" data-go="exam" data-scroll="sim-anchor" title="محاكاة الامتحان" aria-label="محاكاة الامتحان"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"></circle><path d="M12 9v4l2.5 2.5M9 2h6"></path></svg></button><button type="button" class="ico" data-go="quiz" title="اختبار عشوائي" aria-label="اختبار عشوائي"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5"></path><path d="M4 20 21 3"></path><path d="M21 16v5h-5"></path><path d="m15 15 6 6"></path><path d="M4 4l5 5"></path></svg></button><button type="button" class="ico soon" data-go="trace" disabled aria-disabled="true" title="تتبع العمليات" aria-label="تتبع العمليات"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h6M4 12h10M4 18h6"></path><path d="M16 5v6M16 11l3-2M16 11l-3-2"></path></svg></button><button type="button" class="ico soon" data-go="compare" disabled aria-disabled="true" title="المقارنات والتكلفة" aria-label="المقارنات والتكلفة"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20V7"></path></svg></button><button type="button" class="ico soon" data-go="essay" disabled aria-disabled="true" title="تعريفات ومقارنات" aria-label="تعريفات ومقارنات"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h11l3 3v13H5z"></path><path d="M8 11h8M8 15h5"></path></svg></button><div class="grow"></div></aside>
+<main class="main">
+<div class="toggles"><button type="button" class="tg" data-theme="paper"><span class="ar">فاتح</span><span class="en">Light</span></button><button type="button" class="tg on" data-theme="graphite"><span class="ar">داكن</span><span class="en">Dark</span></button><span class="tg sep"></span><button type="button" class="tg" data-lang="en">EN</button><button type="button" class="tg on" data-lang="ar">AR</button></div>
+
+<section class="page on" id="page-home">
+  <div class="wrap">
+    <header class="hero">
+      <div class="brandrow">
+        <div class="mark"></div>
+        <div class="who">Seniors Technology<small><span class="bi-ar">البرمجة الهيكلية</span><span class="bi-en">Structured Programming</span></small></div>
+      </div>
+      <h1><span class="bi-ar">البرمجة الهيكلية</span><span class="bi-en">Structured Programming</span></h1>
+      <p><span class="bi-ar">محاضرات بلغة ++⁦C⁩ من أول سطر كود لحد الكائنات والفئات، بنفس ترتيب المحاضرات وأسئلتها.</span><span class="bi-en">Lectures in C++, from the first line of code to objects and classes, in lecture order with their questions.</span></p>
+      <div class="facts"><span><b id="sp-chapters">9</b> <span class="ar">محاضرات كاملة</span><span class="en">chapters</span></span><span><b id="sp-questions">0</b> <span class="ar">سؤال</span><span class="en">questions</span></span><span><b id="sp-ideas">0</b> <span class="ar">فكرة مرتبة</span><span class="en">ideas</span></span><span><b id="sp-motion">0</b> <span class="ar">موشن تفاعلي</span><span class="en">motion scenes</span></span></div>
+    </header>
+    <div class="sec-title"><h2><span class="bi-ar">المحاضرات</span><span class="bi-en">Lectures</span></h2><span><span class="bi-ar">المتاح منها بالترتيب</span><span class="bi-en">The lectures that are ready, in order</span></span></div>
+    <div class="grid" id="home-chapters"><button type="button" class="card" data-go="ch-01"><span class="num">1</span><span><span class="t"><span class="bi-ar">مقدمة في برمجة ++⁦C⁩</span><span class="bi-en">Introduction to C++ Programming</span></span><span class="s" style="display:block"><span class="bi-ar">لغات البرمجة، المترجمات، نظام التشغيل، أول برنامج، دورة التطوير، والأخطاء.</span><span class="bi-en">Languages, translators, the operating system, your first program, the development cycle, and errors.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-02"><span class="num">2</span><span><span class="t"><span class="bi-ar">البرمجة الأولية</span><span class="bi-en">Elementary Programming</span></span><span class="s" style="display:block"><span class="bi-ar">المتغيرات والأنواع والعمليات والمدخلات.</span><span class="bi-en">Variables, types, operations and input.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-03"><span class="num">3</span><span><span class="t"><span class="bi-ar">جمل الاختيار</span><span class="bi-en">Selections</span></span><span class="s" style="display:block"><span class="bi-ar">⁦if⁩ و⁦switch⁩ والشروط المنطقية.</span><span class="bi-en">if, switch and boolean conditions.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-04"><span class="num">4</span><span><span class="t"><span class="bi-ar">الدوال الرياضية والحروف والنصوص</span><span class="bi-en">Mathematical Functions, Characters and Strings</span></span><span class="s" style="display:block"><span class="bi-ar">دوال الرياضة، الحروف، والنصوص.</span><span class="bi-en">Math functions, characters and strings.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-05"><span class="num">5</span><span><span class="t"><span class="bi-ar">الحلقات التكرارية</span><span class="bi-en">Loops</span></span><span class="s" style="display:block"><span class="bi-ar">⁦while⁩ و⁦for⁩ و⁦do-while⁩.</span><span class="bi-en">while, for and do-while.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-06"><span class="num">6</span><span><span class="t"><span class="bi-ar">الدوال</span><span class="bi-en">Functions</span></span><span class="s" style="display:block"><span class="bi-ar">تعريف الدوال، المعاملات، وإعادة القيمة.</span><span class="bi-en">Defining functions, parameters and return values.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-07"><span class="num">7</span><span><span class="t"><span class="bi-ar">المصفوفات أحادية البعد والسلاسل</span><span class="bi-en">Single-Dimensional Arrays and C-Strings</span></span><span class="s" style="display:block"><span class="bi-ar">المصفوفات وسلاسل ⁦C⁩.</span><span class="bi-en">Arrays and C-strings.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card" data-go="ch-08"><span class="num">8</span><span><span class="t"><span class="bi-ar">المصفوفات متعددة الأبعاد</span><span class="bi-en">Multidimensional Arrays</span></span><span class="s" style="display:block"><span class="bi-ar">المصفوفات ثنائية الأبعاد وتطبيقاتها.</span><span class="bi-en">Two-dimensional arrays and their uses.</span></span><span class="meta"><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span><span><span class="bi-ar"></span><span class="bi-en"></span></span></span></span></button><button type="button" class="card gone" data-go="ch-09" disabled aria-disabled="true"><span class="num">9</span><span><span class="t"><span class="bi-ar">الكائنات والفئات</span><span class="bi-en">Objects and Classes</span></span><span class="s" style="display:block"><span class="bi-ar">محذوف من المنهج</span><span class="bi-en">Deleted from the syllabus</span></span></span></button></div>
+    <div class="sec-title"><h2><span class="bi-ar">الامتحانات والكويزات</span><span class="bi-en">Exams and quizzes</span></h2><span><span class="bi-ar">محاكاة مختلطة من كل الشباتر</span><span class="bi-en">A mixed simulation from every chapter</span></span></div>
+    <div class="grid">
+      <button type="button" class="card" data-go="exam">
+        <span class="num">✎</span><span>
+          <span class="t"><span class="bi-ar">الامتحانات والمحاكاة</span><span class="bi-en">Exams and simulation</span></span>
+          <span class="s" style="display:block"><span class="bi-ar">أسئلة عشوائية من كل الشباتر والأوراق، بنفس صياغتها وإجاباتها المخفية. حل على الورقة الأول وبعدين افتح الإجابة.</span><span class="bi-en">Random questions from every chapter and past paper, in their own wording with the answers hidden. Solve the paper first, then open the answer.</span></span>
+        </span>
+      </button>
+      <button type="button" class="card" data-go="quiz">
+        <span class="num"><span class="bi-ar">؟</span><span class="bi-en">?</span></span><span>
+          <span class="t"><span class="bi-ar">اختبار عشوائي</span><span class="bi-en">Random quiz</span></span>
+          <span class="s" style="display:block"><span class="bi-ar">عشرة أسئلة عشوائية من بنك الموقع، إجاباتها مخفية وتقيّم نفسك بعد كل سؤال، ويظهر مجموعك في الآخر.</span><span class="bi-en">Random questions from sources you pick in the site's bank, at easy, medium, hard and mixed levels, with a countdown timer, a score and a review of your mistakes at the end.</span></span>
+        </span>
+      </button>
+      <button type="button" class="card" data-go="notes">
+        <span class="num">✎</span><span>
+          <span class="t"><span class="bi-ar">ملخصاته وامتحانه</span><span class="bi-en">His summaries and midterm</span></span>
+          <span class="s" style="display:block"><span class="bi-ar">ملخصات الفصول من الثاني إلى الثامن بكلماته، ثم عشرة أسئلة من امتحان منتصف الفصل بإجاباته المعلَّمة عليه.</span><span class="bi-en">The chapter summaries from two to eight in his own words, then ten midterm questions with the answers marked on it.</span></span>
+        </span>
+      </button>
+      <button type="button" class="card" data-go="review">
+        <span class="num">✎</span><span>
+          <span class="t"><span class="bi-ar">مراجعة وأسئلة الفصول</span><span class="bi-en">Chapter reviews and questions</span></span>
+          <span class="s" style="display:block"><span class="bi-ar">مراجعة كل فصل ثم أسئلته: سهل ومتوسط وصعب، 602 سؤال بإجاباتها وشرحها، من ملفاته.</span><span class="bi-en">Each chapter's review, then its questions: easy, medium and hard, 602 with answers and explanations, from his files.</span></span>
+        </span>
+      </button>
+    </div>
+    <div class="sec-title"><h2><span class="bi-ar">طريقة المذاكرة</span><span class="bi-en">How to study</span></h2><span><span class="bi-ar">نفس الترتيب في كل محاضرة</span><span class="bi-en">The same order in every lecture</span></span></div>
+    <div class="grid"><article class="card how-card"><span class="num">1</span><span><span class="t"><span class="bi-ar">افتح الشابتر</span><span class="bi-en">Open the chapter</span></span><span class="s" style="display:block"><span class="bi-ar">شغّل الموشن والمعامل وجاوب سؤال التوقّع قبل ما تكمل.</span><span class="bi-en">Run the motion and the operator, and answer the predict question before you carry on.</span></span></span></article><article class="card how-card"><span class="num">2</span><span><span class="t"><span class="bi-ar">اقرأ الشرح</span><span class="bi-en">Read the explanation</span></span><span class="s" style="display:block"><span class="bi-ar">كل جزئية لوحدها، وتحت شرحها ⁦toggle⁩ أسئلتها على طول.</span><span class="bi-en">Each part on its own, with its questions in a toggle right under it.</span></span></span></article><article class="card how-card"><span class="num">3</span><span><span class="t"><span class="bi-ar">حل وانت ماشي</span><span class="bi-en">Solve as you go</span></span><span class="s" style="display:block"><span class="bi-ar">بعد كل جزئية افتح ⁦toggle⁩ أسئلتها وحلّها، وسيب الفخاخ والتدريب الشامل لآخر الشابتر.</span><span class="bi-en">After each part open its questions and solve them, and leave the traps and the full practice for the end of the chapter.</span></span></span></article></div>
+    <footer class="foot"><span>Seniors Technology</span><span><span class="bi-ar">تعلم بذكاء، ابن بذكاء</span><span class="bi-en">Learn smart, build smart</span></span></footer>
+  </div>
+</section>
+<section class="page" id="page-links"><div class="wrap lk-wrap"><div class="mark lk-mark"></div><h1>Seniors Technology</h1><p><span class="ar">تابعنا على كل منصاتنا</span><span class="en">Follow us everywhere</span></p><nav class="lk-list" dir="ltr"><a class="lk" href="https://web.facebook.com/profile.php?id=61595594794886" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">f</b><span>Facebook</span></a><a class="lk" href="https://x.com/seniorstechno" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">X</b><span>X</span></a><a class="lk" href="https://instagram.com/seniorstechno" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">IG</b><span>Instagram</span></a><a class="lk" href="https://tiktok.com/@seniorstechno" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">TT</b><span>TikTok</span></a><a class="lk" href="https://t.me/+DSofo1rtTZMwN2Y0" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">TG</b><span>Telegram</span></a><a class="lk" href="https://whatsapp.com/channel/0029VbEcfU28fewmTmajxU1C" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">WA</b><span>WhatsApp Channel</span></a><a class="lk" href="https://linkedin.com/company/seniors-technology" target="_blank" rel="noopener noreferrer"><b aria-hidden="true">in</b><span>LinkedIn</span></a></nav></div></section>
+<section class="page" id="page-ch-01" data-mod="ch01"></section><section class="page" id="page-ch-02" data-mod="ch02"></section><section class="page" id="page-ch-03" data-mod="ch03"></section><section class="page" id="page-ch-04" data-mod="ch04"></section><section class="page" id="page-ch-05" data-mod="ch05"></section><section class="page" id="page-ch-06" data-mod="ch06"></section><section class="page" id="page-ch-07" data-mod="ch07"></section><section class="page" id="page-ch-08" data-mod="ch08"></section>
+<section class="page" id="page-exam" data-dep="bank">
+  <div class="wrap">
+    <div class="crumbs"><button type="button" data-go="home"><span class="bi-ar">الرئيسية</span><span class="bi-en">Home</span></button><span class="d">/</span><span><span class="bi-ar">الامتحانات</span><span class="bi-en">Exams</span></span></div>
+    <header class="chead">
+      <div class="eyebrow"><span class="bi-ar">أسئلة الامتحانات</span><span class="bi-en">Exam questions</span></div>
+      <h1><span class="bi-ar">محاكاة مختلطة سريعة</span><span class="bi-en">A quick mixed simulation</span></h1>
+      <p class="gist"><span class="bi-ar">عشرة أسئلة عشوائية من أسئلة امتحانات الفصول المبنية، بنفس صياغتها وإجاباتها المخفية: حلّها بنفسك ثم افتح الإجابة وقيّم نفسك، ويظهر مجموعك في الآخر.</span><span class="bi-en">Ten random questions from the built chapters’ exam questions, in their own wording with the answers hidden: solve each one, open the answer, score yourself, and see your total at the end.</span></p>
+    </header>
+    <div id="sim-box"></div>
+    <p class="prov"><span class="bi-ar">الأسئلة بصياغتها الأصلية من الكتاب: أسئلة امتحان كل فصل مبني، بإجاباتها المخفية ومن غير تكرار داخل الجولة، وتقيّم نفسك بعد كل سؤال ويظهر مجموعك في الآخر.</span><span class="bi-en">Questions in their original wording from the book: the exam questions of every built chapter, with the answers hidden and no repeats inside one round; you score yourself after each question and see your total at the end.</span></p>
+    <footer class="foot"><span>Seniors Technology</span><span><span class="bi-ar">تعلم بذكاء، ابن بذكاء</span><span class="bi-en">Learn smart, build smart</span></span></footer>
+  </div>
+</section>
+<section class="page" id="page-notes" data-mod="notes"></section>
+<section class="page" id="page-review" data-mod="review"></section><section class="page" id="page-mistakes"><div class="wrap">
+<div class="crumbs"><a onclick="go('home')"><span class="ar"><span class="bi-ar">الرئيسية</span><span class="bi-en">Home</span></span><span class="en">Home</span></a><span class="d">/</span><span><span class="ar">أخطائي</span><span class="en">My mistakes</span></span></div>
+<header class="chead"><div class="eyebrow"><span class="ar">مراجعة</span><span class="en">Revision</span></div>
+<h1><span class="ar">أخطائي</span><span class="en">My mistakes</span></h1>
+<p class="gist"><span class="ar">الأسئلة اللي غلطت فيها في الجلسة دي بتتجمع هنا عشان تعيد حلها. لو جاوبت السؤال صح في مكانه هيتشال من هنا.</span><span class="en">Questions you got wrong in this session collect here so you can redo them. Answer one correctly in its place and it leaves this list.</span></p></header>
+<div class="mis-bar"><b id="mis-count"></b><button type="button" class="dsx-btn alt" id="mis-clear"><span class="ar">مسح الكل</span><span class="en">Clear all</span></button></div>
+<div id="mis-list"></div>
+<footer class="foot"><span>Seniors Technology</span><span><span class="ar">البرمجة الهيكلية، الفرقة الثانية</span><span class="en">Structured Programming, second year</span></span></footer>
+</div></section>
+<section class="page" id="page-trace"><div class="wrap"><div class="crumbs"><a onclick="go('home')"><span class="ar"><span class="bi-ar">الرئيسية</span><span class="bi-en">Home</span></span><span class="en">Home</span></a><span class="d">/</span><span><span class="ar">تتبع العمليات</span><span class="en">Operation tracing</span></span></div><header class="chead"><div class="eyebrow"><span class="ar">مراجعة</span><span class="en">Revision</span></div><h1><span class="ar">تتبع العمليات خطوة خطوة</span><span class="en">Operation tracing, step by step</span></h1><p class="gist"><span class="ar">توقّع كل خطوة قبل ما تكشفها. 12 تدريب: Stack <span class="nbi">وQueue</span> <span class="nbi">وLinked</span> List <span class="nbi">وBST.</span></span><span class="en">Predict each step before you reveal it. 12 drills: Stack, Queue, Linked List, BST.</span></p></header><div class="dsx-grid"><article class="dsx-card dsx-drill"><h3><span class="ar">Stack 1</span><span class="en">Stack 1</span></h3><p class="dsx-seq dsx-code" dir="ltr">push(3), push(7), pop(), push(9), pop(), pop()</p><ol class="dsx-steps"><li><span class="ar">ادفع 3 ثم 7: القمة 7</span><span class="en">Push 3 then 7: the top is 7</span></li><li><span class="ar">pop يخرج 7</span><span class="en">pop returns 7</span></li><li><span class="ar">ادفع 9: القمة 9</span><span class="en">Push 9: the top is 9</span></li><li><span class="ar">pop يخرج 9 ثم pop يخرج 3</span><span class="en">pop returns 9, then pop returns 3</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">المخرجات: 7، 9، 3 — والستاك فارغ</span><span class="en">Outputs: 7, 9, 3 — and the stack is empty</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Stack 2 — postfix</span><span class="en">Stack 2 — postfix</span></h3><p class="dsx-seq"><span class="ar">تقييم: <code class="dsx-tok" dir="ltr">4 5 + 2 *</code></span><span class="en">Evaluate: <code class="dsx-tok" dir="ltr">4 5 + 2 *</code></span></p><ol class="dsx-steps"><li><span class="ar">ادفع 4 و5</span><span class="en">Push 4 and 5</span></li><li><span class="ar">+ : اسحب 5 و4 واحسب 9 وادفعها</span><span class="en">+: pop 5 and 4, compute 9, push it</span></li><li><span class="ar">ادفع 2</span><span class="en">Push 2</span></li><li><span class="ar">* : اسحب 2 و9 واحسب 18</span><span class="en">*: pop 2 and 9, compute 18</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">الناتج 18</span><span class="en">Result 18</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Stack 3 — أقواس</span><span class="en">Stack 3 — brackets</span></h3><p class="dsx-seq"><span class="ar">فحص: <code class="dsx-tok" dir="ltr">( [ ) ]</code></span><span class="en">Check: <code class="dsx-tok" dir="ltr">( [ ) ]</code></span></p><ol class="dsx-steps"><li><span class="ar">ادفع ( ثم [</span><span class="en">Push ( then [</span></li><li><span class="ar">) يقابل [ ؟ لا — عدم تطابق</span><span class="en">) must match [ — mismatch</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">غير متوازنة</span><span class="en">Not balanced</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Queue 1</span><span class="en">Queue 1</span></h3><p class="dsx-seq dsx-code" dir="ltr">enqueue(3), enqueue(7), dequeue(), enqueue(9), dequeue()</p><ol class="dsx-steps"><li><span class="ar">الطابور: 3 ثم 7، المقدمة 3</span><span class="en">Queue: 3 then 7, the front is 3</span></li><li><span class="ar">dequeue يخرج 3</span><span class="en">dequeue returns 3</span></li><li><span class="ar">أضف 9 في الخلف: 7، 9</span><span class="en">Add 9 at the rear: 7, 9</span></li><li><span class="ar">dequeue يخرج 7</span><span class="en">dequeue returns 7</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">المخرجات: 3، 7 — والباقي 9</span><span class="en">Outputs: 3, 7 — 9 stays</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Queue 2 — دائري</span><span class="en">Queue 2 — circular</span></h3><p class="dsx-seq"><span class="ar">سعة 5، front = 0، rear = 4</span><span class="en">Capacity 5, front = 0, rear = 4</span></p><ol class="dsx-steps"><li><span class="ar">count = 5: الطابور مليان، فالـ enqueue يترفض (overflow) والـ rear يفضل 4</span><span class="en">count = 5: the queue is full, so the enqueue is rejected (overflow) and rear stays 4</span></li><li><span class="ar">لو count = 4 (خانة واحدة فاضية): المكان الجديد <code class="dsx-tok" dir="ltr">(4+1)%5 = 0</code> والـ rear يبقى 0</span><span class="en">If count = 4 (one free slot): the new slot is <code class="dsx-tok" dir="ltr">(4+1)%5 = 0</code> and rear becomes 0</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">الإجابة مشروطة: مليان → يترفض و rear = 4؛ وفيه خانة فاضية → rear = 0</span><span class="en">The answer is conditional: full → rejected and rear stays 4; one free slot → rear = 0</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Queue 3 — أولوية</span><span class="en">Queue 3 — priority</span></h3><p class="dsx-seq"><span class="ar">إدخال: <code class="dsx-tok" dir="ltr">A(2), B(1), C(3)</code> — الأصغر أولاً</span><span class="en">Insert <code class="dsx-tok" dir="ltr">A(2), B(1), C(3)</code> — smallest first</span></p><ol class="dsx-steps"><li><span class="ar">الأولوية الأعلى هي الرقم الأصغر: B</span><span class="en">The highest priority is the smallest number: B</span></li><li><span class="ar">ثم A ثم C</span><span class="en">Then A, then C</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">الخروج: B، A، C</span><span class="en">Order out: B, A, C</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Linked List 1</span><span class="en">Linked List 1</span></h3><p class="dsx-seq"><span class="ar">قائمة: 3 → 7 → 9، إدخال 5 في الأول</span><span class="en">List: 3 → 7 → 9, insert 5 at the head</span></p><ol class="dsx-steps"><li><span class="ar">أنشئ node فيها 5</span><span class="en">Create a node holding 5</span></li><li><span class="ar">next للجديدة تشاور على 3</span><span class="en">The new node's next points at 3</span></li><li><span class="ar">حرّك head للجديدة</span><span class="en">Move head to the new node</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">5 → 3 → 7 → 9</span><span class="en">5 → 3 → 7 → 9</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Linked List 2</span><span class="en">Linked List 2</span></h3><p class="dsx-seq"><span class="ar">حذف 7 من: 3 → 7 → 9</span><span class="en">Delete 7 from: 3 → 7 → 9</span></p><ol class="dsx-steps"><li><span class="ar">امسك اللي قبلها: 3</span><span class="en">Hold the node before it: 3</span></li><li><span class="ar">next بتاعة 3 تشاور على 9</span><span class="en">3's next points at 9</span></li><li><span class="ar">حرّر node <span class="nbi">الـ7</span></span><span class="en">Free the node holding 7</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">3 → 9</span><span class="en">3 → 9</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">Linked List 3</span><span class="en">Linked List 3</span></h3><p class="dsx-seq"><span class="ar">بحث عن 9 في: 3 → 7 → 9</span><span class="en">Search for 9 in: 3 → 7 → 9</span></p><ol class="dsx-steps"><li><span class="ar">قارن 3: لا، امشِ</span><span class="en">Compare 3: no, move on</span></li><li><span class="ar">قارن 7: لا، امشِ</span><span class="en">Compare 7: no, move on</span></li><li><span class="ar">قارن 9: وجدتها</span><span class="en">Compare 9: found</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">3 مقارنات — O(n)</span><span class="en">3 comparisons — O(n)</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">BST 1 — إدخال</span><span class="en">BST 1 — insert</span></h3><p class="dsx-seq"><span class="ar">إدخال 27 في شجرة جذرها 25 ويمينها 30</span><span class="en">Insert 27 into a tree whose root is 25 with 30 on the right</span></p><ol class="dsx-steps"><li><span class="ar">27 أكبر من 25: انزل يمين</span><span class="en">27 is larger than 25: go right</span></li><li><span class="ar">27 أصغر من 30: انزل شمال</span><span class="en">27 is smaller than 30: go left</span></li><li><span class="ar">المكان فارغ: اربطها هناك</span><span class="en">The slot is empty: attach it there</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">27 ابن شمال لـ30</span><span class="en">27 becomes the left child of 30</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">BST 2 — بحث</span><span class="en">BST 2 — search</span></h3><p class="dsx-seq"><span class="ar">بحث عن 27: 25 ثم 30 ثم 27</span><span class="en">Search for 27: 25, then 30, then 27</span></p><ol class="dsx-steps"><li><span class="ar">قارن 25: أكبر، يمين</span><span class="en">Compare 25: larger, go right</span></li><li><span class="ar">قارن 30: أصغر، شمال</span><span class="en">Compare 30: smaller, go left</span></li><li><span class="ar">قارن 27: وجدتها</span><span class="en">Compare 27: found</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">3 مقارنات — العمق 2 (حافتان من الجذر) والمقارنات = العمق + 1</span><span class="en">3 comparisons — depth 2 (two edges from the root), and comparisons = depth + 1</span></div></article><article class="dsx-card dsx-drill"><h3><span class="ar">BST 3 — ترتيب</span><span class="en">BST 3 — in-order</span></h3><p class="dsx-seq"><span class="ar">Inorder لشجرة: 25(15,30)</span><span class="en">Inorder of the tree 25(15,30)</span></p><ol class="dsx-steps"><li><span class="ar">شمال أولاً: 15</span><span class="en">Left first: 15</span></li><li><span class="ar">ثم الجذر: 25</span><span class="en">Then the root: 25</span></li><li><span class="ar">ثم اليمين: 30</span><span class="en">Then the right: 30</span></li></ol><button class="dsx-btn dsx-next" type="button"><span class="ar">الخطوة التالية</span><span class="en">Next step</span></button><button class="dsx-btn alt dsx-reset" type="button"><span class="ar">إعادة</span><span class="en">Reset</span></button><div class="dsx-ans"><b><span class="ar">الإجابة:</span><span class="en">Answer:</span></b> <span class="ar">15، 25، 30 — تصاعدي دائماً في BST</span><span class="en">15, 25, 30 — always ascending in a BST</span></div></article></div><footer class="foot"><span>Seniors Technology</span><span><span class="ar">البرمجة الهيكلية، الفرقة الثانية</span><span class="en">Structured Programming, second year</span></span></footer></div></section>
+<section class="page" id="page-compare"><div class="wrap"><div class="crumbs"><a onclick="go('home')"><span class="ar"><span class="bi-ar">الرئيسية</span><span class="bi-en">Home</span></span><span class="en">Home</span></a><span class="d">/</span><span><span class="ar">المقارنات والتكلفة</span><span class="en">Comparisons &amp; Big-O</span></span></div><header class="chead"><div class="eyebrow"><span class="ar">مراجعة</span><span class="en">Revision</span></div><h1><span class="ar">جدول المقارنات والتكلفة</span><span class="en">Comparison &amp; Big-O table</span></h1><p class="gist"><span class="ar">مراجعة سريعة قبل الامتحان: كل هيكل وتكلفته.</span><span class="en">Quick pre-exam review: every structure and its cost.</span></p></header><div class="dsx-tablewrap"><table class="dsx-table dsx-struct"><tbody><tr><th><span class="ar">الهيكل</span><span class="en">Structure</span></th><th><span class="ar">وصول</span><span class="en">Access</span></th><th><span class="ar">بحث</span><span class="en">Search</span></th><th><span class="ar">إدخال</span><span class="en">Insert</span></th><th><span class="ar">حذف</span><span class="en">Delete</span></th><th><span class="ar">الفكرة</span><span class="en">Idea</span></th></tr><tr><td><b>Array</b></td><td>O(1)</td><td>O(n)</td><td>O(n)</td><td>O(n)</td><td><span class="ar">وصول مباشر بالفهرس</span><span class="en">Direct access by index</span></td></tr><tr><td><b>Stack</b></td><td>O(n)</td><td>O(n)</td><td>O(1) push</td><td>O(1) pop</td><td><span class="ar">LIFO — آخر داخل أول خارج</span><span class="en">LIFO — last in, first out</span></td></tr><tr><td><b>Queue</b></td><td>O(n)</td><td>O(n)</td><td>O(1) enqueue</td><td>O(1) dequeue</td><td><span class="ar">FIFO — أول داخل أول خارج</span><span class="en">FIFO — first in, first out</span></td></tr><tr><td><b>Circular Queue</b></td><td>O(n)</td><td>O(n)</td><td>O(1)</td><td>O(1)</td><td><span class="ar">يلف على المصفوفة بـ %</span><span class="en">Wraps around the array with %</span></td></tr><tr><td><b>Priority Queue</b></td><td>O(1) peek</td><td>O(n)</td><td><span class="ar">O(log n) heap</span><span class="en">O(log n) with a heap</span></td><td><span class="ar">O(log n) heap</span><span class="en">O(log n) with a heap</span></td><td><span class="ar">الأعلى أولوية يخرج الأول</span><span class="en">The highest priority leaves first</span></td></tr><tr><td><b>Singly Linked List</b></td><td>O(n)</td><td>O(n)</td><td><span class="ar">O(1) عند الرأس</span><span class="en">O(1) at the head</span></td><td><span class="ar">O(1) بعد السابق</span><span class="en">O(1) after the previous node</span></td><td><span class="ar">إدخال/حذف بدون إزاحة</span><span class="en">Insert and delete without shifting</span></td></tr><tr><td><b>Doubly Linked List</b></td><td>O(n)</td><td>O(n)</td><td><span class="ar">O(1) عند العقدة</span><span class="en">O(1) at the node</span></td><td><span class="ar">O(1) عند العقدة</span><span class="en">O(1) at the node</span></td><td><span class="ar">مشي في الاتجاهين</span><span class="en">Walk in both directions</span></td></tr><tr><td><b>Circular Linked List</b></td><td>O(n)</td><td>O(n)</td><td><span class="ar">O(1) عند الرأس/الذيل</span><span class="en">O(1) at the head or tail</span></td><td><span class="ar">O(1) بعد السابق</span><span class="en">O(1) after the previous node</span></td><td><span class="ar">آخر عقدة تشاور على الأولى</span><span class="en">The last node points at the first</span></td></tr><tr><td><b>Binary Tree</b></td><td>O(n)</td><td>O(n)</td><td>—</td><td>—</td><td><span class="ar">كل عقدة ابنان على الأكثر</span><span class="en">Each node has at most two children</span></td></tr><tr><td><b>BST</b></td><td>O(h)</td><td>O(h)</td><td>O(h)</td><td>O(h)</td><td><span class="ar">شمال أصغر، يمين أكبر؛ h الارتفاع</span><span class="en">Left smaller, right larger; h is the height</span></td></tr><tr><td><b>Linear Search</b></td><td>—</td><td>O(n)</td><td>—</td><td>—</td><td><span class="ar">يشتغل على غير المرتب</span><span class="en">Works on unsorted data</span></td></tr><tr><td><b>Binary Search</b></td><td>—</td><td>O(log n)</td><td>—</td><td>—</td><td><span class="ar">لازم مرتب</span><span class="en">Needs sorted data</span></td></tr></tbody></table></div><div class="sec-title"><h2><span class="ar">الترتيب</span><span class="en">Sorting</span></h2><span><span class="ar">مقارنات وتبديل وتكلفة كلية</span><span class="en">comparisons, swaps and total cost</span></span></div><div class="dsx-tablewrap"><table class="dsx-table dsx-sort"><tbody><tr><th><span class="ar">الخوارزمية</span><span class="en">Algorithm</span></th><th><span class="ar">مقارنات</span><span class="en">Comparisons</span></th><th><span class="ar">تبديل</span><span class="en">Swaps</span></th><th><span class="ar">التكلفة الكلية</span><span class="en">Total cost</span></th><th><span class="ar">الفكرة</span><span class="en">Idea</span></th></tr><tr><td><b>Selection Sort</b></td><td><span class="ar">O(n²) مقارنات</span><span class="en">O(n²) comparisons</span></td><td><span class="ar">O(n) تبديل</span><span class="en">O(n) swaps</span></td><td><span class="ar">O(n²) الإجمالي</span><span class="en">O(n²) total</span></td><td><span class="ar">أصغر عنصر كل لفة</span><span class="en">The smallest element every pass</span></td></tr></tbody></table></div><p class="dsx-note"><span class="ar">ملحوظة: BST تكلفته O(log n) لو متوازن <span class="nbi">وO</span>(n) في أسوأ حالة (شجرة منحرفة). وطابور الأولويات: الإدخال والحذف O(log n) بالـ heap، ولو منفّذ بمصفوفة غير مرتبة الإدخال O(1) والحذف O(n).</span><span class="en">Note: a BST is O(log n) when balanced and O(n) in the worst case (a skewed tree). A priority queue is O(log n) insert and delete with a heap; with an unsorted array it is O(1) insert and O(n) delete.</span></p><footer class="foot"><span>Seniors Technology</span><span><span class="ar">البرمجة الهيكلية، الفرقة الثانية</span><span class="en">Structured Programming, second year</span></span></footer></div></section>
+<section class="page" id="page-essay"><div class="wrap"><div class="crumbs"><a onclick="go('home')"><span class="ar"><span class="bi-ar">الرئيسية</span><span class="bi-en">Home</span></span><span class="en">Home</span></a><span class="d">/</span><span><span class="ar">تعريفات ومقارنات</span><span class="en">Definitions &amp; comparisons</span></span></div><header class="chead"><h1><span class="ar">تعريفات ومقارنات جاهزة</span><span class="en">Essay-ready definitions &amp; comparisons</span></h1><p class="gist"><span class="ar">12 تعريف و8 مقارنات قصيرة بصياغة امتحان.</span><span class="en">12 definitions and 8 short comparisons in exam wording.</span></p></header><h2><span class="ar">التعريفات</span><span class="en">Definitions</span></h2><div class="dsx-grid"><article class="dsx-card"><h3>Data Structure</h3><p><span class="ar">طريقة تنظيم البيانات في الذاكرة عشان العمليات عليها تبقى سريعة وسهلة.</span><span class="en">A way of organizing data in memory so operations are fast and easy.</span></p></article><article class="dsx-card"><h3>ADT</h3><p><span class="ar">وصف لهيكل بعملياته وسلوكه، من غير تفاصيل التنفيذ.</span><span class="en">A structure described by its operations and behaviour, hiding implementation.</span></p></article><article class="dsx-card"><h3>Stack</h3><p><span class="ar">هيكل LIFO: الإدخال والحذف من القمة بس.</span><span class="en">LIFO structure: insert and remove only at the top.</span></p></article><article class="dsx-card"><h3>Queue</h3><p><span class="ar">هيكل FIFO: الإدخال من الخلف والحذف من المقدمة.</span><span class="en">FIFO structure: insert at rear, remove from front.</span></p></article><article class="dsx-card"><h3>Linked List</h3><p><span class="ar">عقد مربوطة بمؤشرات، كل عقدة فيها قيمة ومؤشر next، وفي القائمة المزدوجة كمان مؤشر prev.</span><span class="en">Nodes linked by pointers; each holds a value and a next pointer, plus a prev pointer in a doubly linked list.</span></p></article><article class="dsx-card"><h3>Node</h3><p><span class="ar">وحدة القائمة: قيمة ومؤشر next للي بعدها، وفي القائمة المزدوجة كمان مؤشر prev للي قبلها.</span><span class="en">List unit: a value plus a next pointer to the following node, and a prev pointer to the previous one in a doubly linked list.</span></p></article><article class="dsx-card"><h3>Binary Tree</h3><p><span class="ar">شجرة كل عقدة فيها ابنان على الأكثر: شمال ويمين.</span><span class="en">Tree where each node has at most two children.</span></p></article><article class="dsx-card"><h3>BST</h3><p><span class="ar">شجرة ثنائية مرتّبة: الشمال أصغر من الجذر واليمين أكبر؛ البحث O(h)، وبيبقى O(log n) بس لو الشجرة متوازنة.</span><span class="en">Ordered binary tree: the left subtree is smaller than the root and the right larger; search is O(h), and O(log n) only when the tree is balanced.</span></p></article><article class="dsx-card"><h3>Traversal</h3><p><span class="ar">زيارة كل عقد الشجرة بترتيب محدد: preorder/inorder/postorder.</span><span class="en">Visiting every tree node in a defined order: preorder, inorder or postorder.</span></p></article><article class="dsx-card"><h3>Big-O</h3><p><span class="ar">حد أعلى (asymptotic upper bound) لنمو تكلفة العملية مع حجم البيانات n.</span><span class="en">An asymptotic upper bound on how an operation's cost grows with input size n.</span></p></article><article class="dsx-card"><h3>Encapsulation</h3><p><span class="ar">إخفاء التفاصيل الداخلية وإظهار العمليات بس.</span><span class="en">Hiding internals, exposing only operations.</span></p></article><article class="dsx-card"><h3>Circular Queue</h3><p><span class="ar">طابور في مصفوفة بيلف آخرها على أولها بـ %.</span><span class="en">Queue in an array wrapping end to start with modulo.</span></p></article></div><h2><span class="ar">المقارنات</span><span class="en">Comparisons</span></h2><div class="dsx-grid"><article class="dsx-card"><h3><span class="ar">Stack <span class="nbi">وQueue</span></span><span class="en">Stack vs Queue</span></h3><p><span class="ar">الستاك LIFO من طرف واحد؛ الطابور FIFO من طرفين.</span><span class="en">Stack is LIFO at one end; queue is FIFO across two ends.</span></p></article><article class="dsx-card"><h3><span class="ar">Array <span class="nbi">وLinked</span> List</span><span class="en">Array vs Linked List</span></h3><p><span class="ar">المصفوفة: وصول O(1) بالفهرس، وإدخال O(n) عشان الإزاحة. القائمة: وصول O(n) بالمشي بالتسلسل، وإدخال O(1) عند موضع معروف من غير إزاحة.</span><span class="en">Array: O(1) access by index, O(n) insert because of shifting. List: O(n) access by walking the nodes, O(1) insert at a known position with no shifting.</span></p></article><article class="dsx-card"><h3><span class="ar">Linear <span class="nbi">وBinary</span> Search</span><span class="en">Linear vs Binary Search</span></h3><p><span class="ar">الخطي O(n) على أي ترتيب؛ الثنائي O(log n) ولازم مرتب.</span><span class="en">Linear O(n) any order; binary O(log n), must be sorted.</span></p></article><article class="dsx-card"><h3><span class="ar">Singly <span class="nbi">وDoubly</span></span><span class="en">Singly vs Doubly</span></h3><p><span class="ar">الأحادية next بس؛ الثنائية next <span class="nbi">وprev</span> ومشي راجع.</span><span class="en">Singly has next only; doubly adds prev and backward walk.</span></p></article><article class="dsx-card"><h3><span class="ar">Preorder <span class="nbi">وInorder</span> <span class="nbi">وPostorder</span></span><span class="en">Preorder vs Inorder vs Postorder</span></h3><p><span class="ar">الجذر أولاً / في النص / آخراً. Inorder في BST تصاعدي.</span><span class="en">Root first / middle / last. BST inorder is ascending.</span></p></article><article class="dsx-card"><h3><span class="ar">Queue <span class="nbi">وCircular</span> Queue</span><span class="en">Queue vs Circular</span></h3><p><span class="ar">العادي يضيّع خانات المقدمة؛ الدائري يعيد استخدامها باللف.</span><span class="en">Plain queue wastes front slots; circular reuses them by wrapping.</span></p></article><article class="dsx-card"><h3><span class="ar">Binary Tree <span class="nbi">وBST</span></span><span class="en">Binary Tree vs BST</span></h3><p><span class="ar">الثنائية شكل بس؛ BST تضيف قاعدة الترتيب، فالبحث O(h) — سريع لو الشجرة متوازنة.</span><span class="en">A binary tree is shape only; a BST adds ordering, so search is O(h) — fast when the tree is balanced.</span></p></article><article class="dsx-card"><h3><span class="ar">Abstraction <span class="nbi">وEncapsulation</span></span><span class="en">Abstraction vs Encapsulation</span></h3><p><span class="ar">التجريد: إيه العمليات. التغليف: إخفاء إزاي متنفذة.</span><span class="en">Abstraction: what operations. Encapsulation: hiding how.</span></p></article></div></div></section>
+<section class="page" id="page-quiz" data-dep="bank">
+  <div class="wrap">
+    <div class="crumbs"><button type="button" data-go="home"><span class="ar"><span class="bi-ar">الرئيسية</span><span class="bi-en">Home</span></span><span class="en">Home</span></button><span class="d">/</span><span><span class="ar"><span class="bi-ar">اختبار عشوائي</span><span class="bi-en">Random quiz</span></span><span class="en">Random quiz</span></span></div>
+    <header class="chead">
+      <div class="eyebrow"><span class="ar">بنك الأسئلة</span><span class="en">Question bank</span></div>
+      <h1><span class="ar"><span class="bi-ar">اختبار عشوائي</span><span class="bi-en">Random quiz</span></span><span class="en">Random quiz</span></h1>
+      <p class="gist"><span class="ar">عشرة أسئلة عشوائية من أسئلة امتحانات الفصول المبنية، بصياغتها الأصلية وإجاباتها المخفية، تقيّم نفسك بعد كل سؤال ويظهر مجموعك في الآخر.</span><span class="en">Ten random questions from the built chapters’ exam questions, in their own wording with the answers hidden; you score yourself after each one and see your total at the end.</span></p>
+    </header>
+    <div id="quiz-setup" class="quiz-setup"></div>
+    <div id="quiz-exam" hidden="">
+      <div class="quiz-bar">
+        <div class="quiz-bar-row">
+          <div><span class="quiz-timer-lbl"><span class="ar">الوقت المتبقي</span><span class="en">Time left</span></span><span class="quiz-timer" id="quiz-timer">--:--</span></div>
+          <div class="quiz-prog">
+            <div class="quiz-prog-txt" id="quiz-prog-txt"></div>
+            <div class="quiz-track"><div class="quiz-fill" id="quiz-fill"></div></div>
+          </div>
+          <button type="button" class="quiz-btn ghost" id="quiz-cancel"><span class="ar">إلغاء</span><span class="en">Cancel</span></button>
+          <button type="button" class="quiz-btn" id="quiz-finish"><span class="ar">إنهاء وتسليم</span><span class="en">Finish</span></button>
+        </div>
+        <div class="quiz-confirm" id="quiz-confirm"></div>
+        <div class="quiz-nav" id="quiz-nav"></div>
+      </div>
+      <div id="quiz-list"></div>
+    </div>
+    <div id="quiz-results" hidden="">
+      <div class="quiz-timeout" id="quiz-timeout"><span class="ar">الوقت خلص، فالاختبار اتسلّم تلقائيًا.</span><span class="en">Time is up, so the quiz was handed in automatically.</span></div>
+      <div class="quiz-score" id="quiz-score"></div>
+      <div class="sec-title"><h2><span class="ar">مراجعة الأسئلة</span><span class="en">Question review</span></h2><span><span class="ar">الغلط بيروح لصفحة أخطائي عشان تعيده</span><span class="en">Wrong answers go to My mistakes so you can redo them</span></span></div>
+      <div id="quiz-review"></div>
+    </div>
+    <footer class="foot"><span>Seniors Technology</span><span><span class="ar">البرمجة الهيكلية، الفرقة الثانية</span><span class="en">Structured Programming, second year</span></span></footer>
+  </div>
+</section>
+
+</main>
+</div>
+<script src="data/shared.js"></script>
+<script src="data/sp_counts.js"></script>
+<script type="application/json" id="units-en">{"<p>مفيش طريق تاني مختلف بينهم داخل الشجرة.</p>": "There is no second, different path between them inside the tree.", "<p>Trees <strong>recursive</strong> لأن كل subtree فيها هي نفسها شجرة كاملة بنفس التعريف، فبنحل عليها بنفس الطريقة مرة واتنين.</p>": "Trees are recursive, because every subtree is itself a complete tree by the same definition, so we solve it the same way, again and again.", "<p>the <strong>compilers</strong> بتمثل بنية البرنامج بشجرة (parse tree): العملية فوق، وأطرافها تحتها، وكل جزء فرعي شجرة لوحده.</p>": "Compilers represent a program's structure as a tree (parse tree): the operator on top, its operands below it, and every sub-part a tree of its own.", "<strong>الهرمية</strong>": "hierarchical", "<strong>صفر أو ولدين</strong>": "zero or two children", "<strong>من الشمال لليمين من غير فجوات</strong>": "from left to right with no gaps", "<p>كل عقدة ليها ولد واحد، فالشجرة بقت شبه خط مستقيم.</p>": "Every node has one child, so the tree has become almost a straight line.", "<p>لأن اليمين أطول بكتير من الشمال.</p>": "Because the right side is much longer than the left.", "<h4>إزاي تفرق بين الأنواع بسرعة؟</h4>": "How do you tell the types apart quickly?", "<p>في <strong>Binary Tree</strong>: كل عقدة ليها ولدين بالكتير (شمال ويمين)، وكل عقدة غير الجذر ليها أب واحد بالضبط، والشجرة غير الفاضية ليها جذر واحد بالضبط.</p>": "In a binary tree: every node has at most two children (left and right), every node except the root has exactly one parent, and a non-empty tree has exactly one root.", "<p>لو الشجرة مليانة لآخر مستوى (Perfect) وارتفاعها h والجذر level 0: <span class=\"seq\" dir=\"ltr\">Leaves = 2^h</span></p>": "If the tree is full to the last level (perfect) with height h and the root at level 0: Leaves = 2^h", "<p>الشجرة المليانة لآخر مستوى (Perfect) ارتفاعها h: <span class=\"seq\" dir=\"ltr\">Total Nodes = 2^(h+1) − 1</span></p>": "A tree full to the last level (perfect) with height h: Total Nodes = 2^(h+1) − 1", "<p>أكتر مستويات لشجرة فيها N عقدة لما تبقى خط كل عقدة بولد واحد: <span class=\"seq\" dir=\"ltr\">N levels</span>. The fewest levels come when it is filled as much as possible, and that is counted from the largest full tree that can hold N.</p>": "The most levels for a tree of N nodes is when it becomes a line with one child per node: N levels. The fewest levels come when it is filled as much as possible, and that is counted from the other side.", "<p class=\"law-ex\">شجرة مليانة من L مستوى فيها <span class=\"seq\" dir=\"ltr\">2^L − 1</span> عقدة بالكتير.</p>": "A tree filled to L levels holds at most 2^L − 1 nodes.", "<p>دوس «التالي» في كل كارت وشوف العقدة اللي بتتزار دلوقتي منورة، والبادج اللي فوق كل عقدة هو رقم ترتيب زيارتها، وخانات الناتج بتتملى تحت بنفس الترتيب.</p>": "Press next on each card and watch the node being visited light up; the badge above each node is its visit order, and the output cells fill underneath in the same order.", "<p class=\"trav-sub\">الجذر الأول</p>": "The root first", "<p class=\"trav-sub\">الجذر في النص</p>": "The root in the middle", "<p class=\"trav-sub\">الجذر آخر واحد</p>": "The root last", "<h4>ملخص مكان الجذر</h4>": "Summary: where the root falls", "<th>مكان الجذر</th>": "Where the root falls", "<td>أول واحد</td>": "First", "<td>في النص</td>": "In the middle", "<td>آخر واحد</td>": "Last", "<td>مستوى مستوى</td>": "Level by level", "<td>أول واحد في المستوى الأول</td>": "First in the first level", "<p>the <strong>Inorder</strong> في BST بتطلع العناصر مرتبة تصاعدي، وده اللي بيخليها أهم traversal عمليًا.</p>": "Inorder on a BST returns the elements in ascending order, and that is what makes it the most practical traversal.", "<p>مكان الجذر هو الفرق: <strong>Preorder</strong> الجذر أول واحد (جذر-شمال-يمين)، <strong>Inorder</strong> الجذر في النص، <strong>Postorder</strong> الجذر آخر واحد (شمال-يمين-جذر). والشمال دايمًا بيخلص قبل اليمين.</p>": "Where the root falls is the difference: Preorder puts the root first (root-left-right), Inorder puts it in the middle, Postorder puts it last (left-right-root). And the left side always finishes before the right.", "<li>كل قيم الشمال أصغر من العقدة.</li>": "Every value on the left is smaller than the node.", "<li>كل قيم اليمين أكبر من العقدة.</li>": "Every value on the right is bigger than the node.", "<li>القاعدة بتتطبق على الشجرة الفرعية كلها، مش الأولاد المباشرين بس.</li>": "The rule applies to the whole subtree, not only to the immediate children.", "<p>The BST rule: left is smaller and right is bigger at every node. The result is that the <strong>Inorder</strong> بتاع أي BST بيطلع مرتب تصاعدي مهما كان ترتيب الإدخال.</p>": "The BST rule: left is smaller and right is bigger at every node. The result is that the Inorder of any BST comes out ascending, whatever the insertion order was.", "<p>البحث في BST متوازنة زمنه <span class=\"seq\" dir=\"ltr\">O(log n)</span>، لكن لو الإدخال كان مرتب تصاعدي أو تنازلي الشجرة بتبقى <strong>Skewed</strong> شبه خط مستقيم.</p>": "Searching a balanced BST costs O(log n), but if the input was ascending or descending the tree becomes skewed, almost a straight line.", "<p class=\"law-ex\">مثال: إدخال <span class=\"seq\" dir=\"ltr\">10, 20, 30, 40, 50</span> بالترتيب يعمل خط يمين، والبحث عن 50 يعدي على الخمس عقد كلهم.</p>": "Example: inserting 10, 20, 30, 40, 50 in that order makes a right line, and searching for 50 passes through all five nodes.", "<button type=\"button\" class=\"btn primary avl-btn\" data-a=\"add\">ضيف</button>": "Add", "<button type=\"button\" class=\"btn avl-btn\" data-a=\"rand\">رقم عشوائي</button>": "Random number", "<button type=\"button\" class=\"btn avl-btn\" data-a=\"clear\">امسح الشجرة</button>": "Clear the tree", "<label class=\"avl-speed\">السرعة <input id=\"nx-tree-avl-spd\" type=\"range\" min=\"0.5\" max=\"3\" step=\"0.5\" value=\"1\" aria-label=\"سرعة الحركة\"></label>": "Speed", "<h4>إزاي تعرف نوع الحالة؟</h4>": "How do you recognise the case?", "<h4>ملخص الحالات الأربع</h4>": "Summary of the four cases", "<th>الحالة</th>": "Case", "<th>الشكل</th>": "Shape", "<th>الإصلاح</th>": "Fix", "<td>خط شمال</td>": "Left line", "<td>خط يمين</td>": "Right line", "<td>زجزاج شمال-يمين</td>": "Left-right zigzag", "<td>زجزاج يمين-شمال</td>": "Right-left zigzag", "<button type=\"button\" class=\"btn primary avl-btn\" data-a=\"add\" disabled=\"\">ضيف</button>": "Add", "<button type=\"button\" class=\"btn avl-btn\" data-a=\"rand\" disabled=\"\">رقم عشوائي</button>": "Random number", "<button type=\"button\" class=\"btn avl-btn\" data-a=\"clear\" disabled=\"\">امسح الشجرة</button>": "Clear the tree", "<h4>تتبع على شجرة صغيرة</h4>": "Trace on a small tree", "<h4>تتبع سريع على شجرة الملخص</h4>": "Quick trace on the summary tree", "<p>الدالتين <strong>recursive</strong>: the empty-tree case returns 0, and otherwise each function adds up the result from the left and the right.</p>": "Both functions are recursive: the empty-tree case returns 0, and otherwise each function adds up the result from the left and the right.", "<p class=\"law-ex\">الفرق: <span class=\"seq\" dir=\"ltr\">numbernode()</span> بتزود 1 للعقدة نفسها، و<span class=\"seq\" dir=\"ltr\">leafcount()</span> بترجع 1 لو العقدة ملهاش أولاد.</p>": "The difference: numbernode() adds 1 for the node itself, and leafcount() returns 1 if the node has no children.", "<p>التلاتة في أسئلتك معناهم كل عقدة صفر أو ولدين. عقدة واحدة بولد واحد تكسر الشرط.</p>": "All three of your questions mean the same thing: every node has zero or two children. A single node with one child breaks the condition.", "<h3>🏁 خلصت الشرح كله</h3>": "🏁 You finished the whole explanation", "<button type=\"button\" class=\"btn primary\" data-goto=\"result\">شوف النتيجة الإجمالية 🏆</button>": "See your overall score 🏆", "<p><strong>Leaf</strong> عقدة ملهاش أي أولاد. و<strong>Level</strong> العقدة مسافتها من الجذر بعدد الـedges، والجذر level 0. و<strong>Height</strong> الشجرة هو أكبر level موجود فيها.</p>": "Leaf: a node with no children. Level: the node's distance from the root in edges, with the root at level 0. Height: the largest level in the tree.", "<p><strong>Ancestors</strong> عقدة هم كل اللي فوقها وانت طالع للجذر، بنكتبهم من الأب المباشر لفوق. و<strong>Sibling</strong> العقدة هو اللي ليه نفس أبوها.</p>": "Ancestors: every node above it on the way up to the root, written from the immediate parent upward. Sibling: a node that shares the same parent.", "<p>Relationship <strong>الهرمية</strong> (hierarchical) يعني أب فوق وأولاد تحته، وكل ولد ممكن يبقى أب للي تحته — دي طبيعة الشجرة بالضبط.</p>": "<p>The <strong>hierarchical</strong> relationship means a parent above and children below it, and every child can itself be the parent of what sits under it — that is exactly the nature of a tree.</p>", "<p>كل عقدة فيها ليها <strong>صفر أو ولدين</strong>. مفيش عقدة ليها ولد واحد بس.</p>": "<p>Every node has <strong>zero or two children</strong>. No node has exactly one child.</p>", "<p>كل المستويات مليانة بالكامل ما عدا آخر مستوى ممكن يكون مش مليان، لكن آخر مستوى بيتملى <strong>من الشمال لليمين من غير فجوات</strong>.</p>": "<p>Every level is completely full except the last, which may be partly filled, but that last level fills <strong>from left to right with no gaps</strong>.</p>", "<p>الدالتين <strong>recursive</strong>: حالة الشجرة الفاضية بترجع 0، وغير كده كل دالة بتجمع نتيجة الشمال واليمين.</p>": "<p>Both functions are <strong>recursive</strong>: the empty-tree case returns 0, and otherwise each function adds up the result from the left and the right.</p>", "<li><code>enqueue</code> Add on the right, and<code>dequeue</code> شيل من الشمال.</li>": {"ar": "<code>enqueue</code> بيضيف على اليمين، و<code>dequeue</code> بيشيل من الشمال.", "en": "<code>enqueue</code> adds on the right, and <code>dequeue</code> removes from the left."}, "<li><code>front()</code> and<code>getback()</code> بيبصوا بس ومبيغيروش الحالة — اكتب القيمة اللي رجعت على جنب وسيب الصف زي ما هو.</li>": {"ar": "<code>front()</code> و<code>getback()</code> بيبصوا بس ومبيغيروش الحالة — اكتب القيمة اللي رجعت على جنب وسيب الصف زي ما هو.", "en": "<code>front()</code> and <code>getback()</code> only look, they do not change the state — write down the value that came back and leave the row as it is."}, "<li>The<bdi>queue</bdi> بنية <bdi>FIFO</bdi>: أول واحد دخل أول واحد يخرج.</li>": {"ar": "الـ<bdi>queue</bdi> بنية <bdi>FIFO</bdi>: أول واحد دخل أول واحد يخرج.", "en": "A <bdi>queue</bdi> is a <bdi>FIFO</bdi> structure: the first one in is the first one out."}, "<p>بنتتبع أربعة حاجات: <code>front</code> and<code>rear</code> and<code>count</code> عدد العناصر والـarray نفسها. البداية <code>front = rear = -1</code> and<code>count = 0</code>، والفاضي شرطه <code>count == 0</code>، والمليان شرطه <code>count == max</code>. و<code>DisplayQueue()</code> بيعرض من الـfront للـrear، وdequeue على queue فاضي بيبلغ underflow.</p>": {"ar": "بنتتبع أربعة حاجات: <code>front</code> و<code>rear</code> و<code>count</code> عدد العناصر والـarray نفسها. البداية <code>front = rear = -1</code> و<code>count = 0</code>، والفاضي شرطه <code>count == 0</code>، والمليان شرطه <code>count == max</code>. و<code>DisplayQueue()</code> بيعرض من الـfront للـrear، وdequeue على queue فاضي بيبلغ underflow.", "en": "We track four things: <code>front</code>, <code>rear</code>, <code>count</code> — the number of elements — and the array itself. The start is <code>front = rear = -1</code> and <code>count = 0</code>; empty means <code>count == 0</code> and full means <code>count == max</code>. <code>DisplayQueue()</code> shows from front to rear, and dequeue on an empty queue reports underflow."}, "<p>Double-ended queue: الإضافة والحذف من الطرفين: <code>addFront</code> and<code>addBack</code> and<code>removeFront</code> and<code>removeBack</code>، والعرض بيبقى من الـfront للـrear.</p>": {"ar": "الـDeque: الإضافة والحذف من الطرفين: <code>addFront</code> و<code>addBack</code> و<code>removeFront</code> و<code>removeBack</code>، والعرض بيبقى من الـfront للـrear.", "en": "Double-ended queue: insertion and deletion at both ends — <code>addFront</code>, <code>addBack</code>, <code>removeFront</code> and <code>removeBack</code> — and the display runs from front to rear."}, "<td><span class=\"seq\">1 / 0 / 5</span> مليانة</td>": {"ar": "<span class=\"seq\">1 / 0 / 5</span> مليانة", "en": "<span class=\"seq\">1 / 0 / 5</span> full"}, "<td><span class=\"seq\">2 / 1 / 5</span> مليانة</td>": {"ar": "<span class=\"seq\">2 / 1 / 5</span> مليانة", "en": "<span class=\"seq\">2 / 1 / 5</span> full"}, "<td><span class=\"seq\">10, 30</span> ← مش في الاختيارات</td>": {"ar": "<span class=\"seq\">10, 30</span> ← مش في الاختيارات", "en": "<span class=\"seq\">10, 30</span> ← not among the choices"}, "<p class=\"step-note\">خطوة 0 من 8: البداية فاضية.</p>": {"ar": "خطوة 0 من 8: البداية فاضية.", "en": "Step 0 of 8: the start, empty."}, "<p class=\"step-note\">خطوة 0 من 3: الوضع الحالي: C عند الـfront وF عند الـrear، وخانة index 0 فاضية.</p>": {"ar": "خطوة 0 من 3: الوضع الحالي: C عند الـfront وF عند الـrear، وخانة index 0 فاضية.", "en": "Step 0 of 3: the current state — C at the front and F at the rear, with index 0 empty."}, "<p class=\"step-note\">خطوة 0 من 8: نبدأ والـdeque فاضية.</p>": {"ar": "خطوة 0 من 8: نبدأ والـdeque فاضية.", "en": "Step 0 of 8: we start with the deque empty."}, "<p class=\"step-note\">خطوة 0 من 8: مفيش عناصر مستنية.</p>": {"ar": "خطوة 0 من 8: مفيش عناصر مستنية.", "en": "Step 0 of 8: nothing is waiting."}, "<p class=\"step-note\">خطوة 0 من 6: ابدأ بأول موقف.</p>": {"ar": "خطوة 0 من 6: ابدأ بأول موقف.", "en": "Step 0 of 6: start with the first situation."}}</script>
+<script>
+/* ---- dictionary containers (slices are merged by the loader) ---- */
+var __S=window.__DS_SHARED||{};
+var LANG_EN=__S.lang||{},LANG_AR={};
+var __MAP3=__S.map3||{},__MAP4=__S.map4||{},__MAP6=__S.map6||{},__TPL=(__S.tpl||[]).slice(),__LABEN=__S.laben||{},__QLAW=__S.qlaw||{};
+window.__MAP3=__MAP3;window.__MAP4=__MAP4;window.__MAP6=__MAP6;window.__TPL=__TPL;window.__LABEN=__LABEN;window.__QLAW=__QLAW;
+var QDATA={},SCENES={},IDEA_BRIEF={};
+window.__IDEAS_INDEX=(__S.ideasIndex||null);
+window.__DATA_STORE__=window.__DATA_STORE__||{};
+(function(){for(var k in LANG_EN){if(!(LANG_EN[k] in LANG_AR))LANG_AR[LANG_EN[k]]=k;}})();
+function __dsMerge(d){
+  if(!d)return;var k,i;
+  if(d.lang){for(k in d.lang){LANG_EN[k]=d.lang[k];if(!(LANG_EN[k] in LANG_AR))LANG_AR[LANG_EN[k]]=k;}}
+  if(d.map3){for(k in d.map3)__MAP3[k]=d.map3[k];}
+  if(d.map4){for(k in d.map4)__MAP4[k]=d.map4[k];}
+  if(d.map6){for(k in d.map6)__MAP6[k]=d.map6[k];}
+  if(d.tpl){for(i=0;i<d.tpl.length;i++)__TPL.push(d.tpl[i]);}
+  if(d.laben){for(k in d.laben)__LABEN[k]=d.laben[k];}
+  if(d.qlaw){for(k in d.qlaw)__QLAW[k]=d.qlaw[k];}
+  if(d.questions){for(k in d.questions)QDATA[k]=d.questions[k];window.__QDATA_DIRTY=1;}
+  if(d.scenes){
+    if(Object.prototype.toString.call(d.scenes)==='[object Array]'){SCENES[d.id||'']=d.scenes;}
+    else{for(k in d.scenes)SCENES[k]=d.scenes[k];}
+  }
+  if(d.brief){for(k in d.brief)IDEA_BRIEF[k]=d.brief[k];}
+  if(d.scenes){try{var _labs=document.querySelectorAll('.lab[data-lab][data-done]');
+    for(i=0;i<_labs.length;i++){var _st=_labs[i].querySelector('.stage');
+      if(_st&&!_st.children.length){delete _labs[i].dataset.done;}}}catch(e){}}
+  if(d.id)window.__DS_LASTID=d.id;
+}
+
+/* lookup helpers, verbatim from the single file */
+window.__LOOK=function(x){ if(x==null) return null; var t=String(x), e=null; try{ if(window.__MAP3&&typeof window.__MAP3[t]==="string"&&window.__MAP3[t]) e=window.__MAP3[t]; }catch(_e){} if(!e&&window.__MAP4&&typeof window.__MAP4[t]==="string"&&window.__MAP4[t]) e=window.__MAP4[t]; if(!e&&window.__MAP6&&typeof window.__MAP6[t]==="string"&&window.__MAP6[t]) e=window.__MAP6[t]; if(!e&&window.__TRT){ try{ e=window.__TRT(t); }catch(_e){} } if(!e&&window.__LABEN&&typeof window.__LABEN[t]==="string"&&window.__LABEN[t]) e=window.__LABEN[t]; if(!e){ try{ var bl=document.querySelectorAll('script[id$="-txt"],script[id$="-en"],script[id$="-map"]'); for(var i=0;i<bl.length;i++){ var b=bl[i]; if(!b.__m){ try{ b.__m=JSON.parse(b.textContent||"{}"); }catch(_e2){ b.__m={}; } } if(b.__m&&typeof b.__m[t]==="string"&&b.__m[t]){ e=b.__m[t]; break; } } }catch(_e3){} } if(e&&e!==t) return e; return null; };window.__PAIR=function(ar,en){ if(en==null) return ar; if(/class=["']?ar\b/i.test(en)) return en; var eh=/<\/?[a-z][^>]*>/i.test(en)?en:(window.esc?esc(en):en); return '<span class="ar">'+ar+'</span><span class="en">'+eh+'</span>'; };
+window.__LX=function(s){if(s==null)return s;try{if(document.documentElement.getAttribute("data-lang")!=="en")return s;}catch(e){return s;}try{if(typeof window.__LM==="function"){var v=window.__LM(s);if(v&&v!==s)return v;}}catch(e){}try{var bl=document.querySelectorAll('script[id$="-txt"],script[id$="-en"]');for(var i=0;i<bl.length;i++){var b=bl[i];if(!b.__m){try{b.__m=JSON.parse(b.textContent||"{}");}catch(e){b.__m={};}}if(b.__m&&b.__m[s])return b.__m[s];}}catch(e){}return s;};
+;
+window.__T=function(ar,en){try{return (window.document.documentElement.getAttribute('data-lang')==='en')?(en==null?ar:en):ar;}catch(e){return ar;}};window.__stepNote=function(i,n,txt){var E=function(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};var en=null; try{ if(window.__MAP3&&window.__MAP3[txt]) en=window.__MAP3[txt]; }catch(e){} if(!en&&typeof window.__LM==='function') en=window.__LM(txt); if(!en&&window.__TRT){ try{ en=window.__TRT(txt); }catch(e){} } if(en===txt) en=null;var arp='\u062e\u0637\u0648\u0629 '+i+' \u0645\u0646 '+n+': ';if(!en||en===txt) return E(arp+txt);return '<span class=ar>'+E(arp+txt)+'</span><span class=en>'+E('Step '+i+' of '+n+': '+en)+'</span>';};
+;
+window.__TPICK=function(ar,en){try{if(document.documentElement.getAttribute("data-lang")==="en")return en;}catch(e){}return ar;};
+;
+
+function isEn(){return document.documentElement.getAttribute('data-lang')==='en'}
+function T(s){return isEn()&&LANG_EN[s]?LANG_EN[s]:s}
+
+function $(s,r){return (r||document).querySelector(s)}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+
+var IDEA_BRIEF={};;
+function renderBrief(key){
+  var b=IDEA_BRIEF[key]; if(!b)return null;
+  var labels=[['بتتسأل إزاي؟','How it is asked'],['القانون والخطوات','Rule and steps'],['مثال محلول','Worked example'],['الفخ الشائع','Common trap']];
+  var cls=['ib-ask','ib-steps','ib-ex','ib-trap'];
+  var box=el('div','idea-brief');
+  var head=el('div','ib-head');
+  head.innerHTML='<span class="ar">شرح أسئلة الجزئية دي</span><span class="en">How this idea\'s questions work</span>';
+  box.appendChild(head);
+  var grid=el('div','ib-grid');
+  for(var i=0;i<4;i++){
+    var cell=el('div','ib-cell '+cls[i]);
+    var lbl=el('span','ib-lbl');
+    lbl.innerHTML='<span class="ar">'+labels[i][0]+'</span><span class="en">'+labels[i][1]+'</span>';
+    cell.appendChild(lbl);
+    var txt=el('div','ib-txt');
+    txt.innerHTML='<span class="ar">'+esc(b[i])+'</span><span class="en">'+esc(b[i+4])+'</span>';
+    cell.appendChild(txt);
+    grid.appendChild(cell);
+  }
+  box.appendChild(grid);
+  return box;
+}
+/* ---- questions: lazy render per idea ---- */
+function renderQuestions(container,key){
+  if(container.dataset.done)return; container.dataset.done='1';
+  var brief=renderBrief(key); if(brief)container.appendChild(brief);
+  var list=QDATA[key]||[];
+  list.forEach(function(item,i){
+    var wrap=el('div','qwrap');
+    var head=el('div','q-head');
+    head.appendChild(el('span','q-num',(isEn()?'Question ':'سؤال ')+(i+1)));
+    head.appendChild(el('span','q-src',T(item.s)));
+    wrap.appendChild(head);
+    var holder=el('div'); holder.innerHTML=window.SM(item.h);
+    wrap.appendChild(holder);
+    container.appendChild(wrap);
+  });
+}
+function toggleIdea(head,force){
+  var body=head.nextElementSibling;
+  var open=force!=null?force:body.hidden;
+  body.hidden=!open; head.setAttribute('aria-expanded',open?'true':'false');
+  if(open)renderQuestions(body,head.dataset.idea);
+  return open;
+}
+document.addEventListener('click',function(__e){
+  var __h=__e.target&&__e.target.closest?__e.target.closest('.idea-head'):null;
+  if(__h){toggleIdea(__h);return;}
+  var __c=__e.target&&__e.target.closest?__e.target.closest('[data-open-idea]'):null;
+  if(__c){var __k=__c.dataset.openIdea,__p=__k.split(':');
+    var __i=document.getElementById('idea-'+__p[0]+'-'+__p[1]);if(!__i)return;
+    toggleIdea($('.idea-head',__i),true);__i.scrollIntoView({behavior:'smooth',block:'start'});}
+},false);
+$$('[data-open-idea]').forEach(function(chip){
+  chip.addEventListener('click',function(){
+    var key=chip.dataset.openIdea, parts=key.split(':');
+    var idea=document.getElementById('idea-'+parts[0]+'-'+parts[1]);
+    if(!idea)return;
+    toggleIdea($('.idea-head',idea),true);
+    idea.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+document.addEventListener('click',function(e){
+  var b=e.target.closest?e.target.closest('.ds-hint-btn'):null;
+  if(b&&b.nextElementSibling)b.nextElementSibling.classList.toggle('on');
+});
+
+/* ---- motion labs ---- */
+function buildViz(scene){
+  var viz=el('div','viz '+(scene.kind==='stack'?'stack':scene.kind==='tree'?'tree':''));
+  var hi=scene.hi||[], labels=scene.labels||{};
+  if(scene.kind==='tree'){
+    scene.items.forEach(function(row,r){
+      var rowEl=el('div','tree-row');
+      row.forEach(function(v,c){
+        var b=el('div','box'+(hi.indexOf(r+','+c)>=0?' hi':''),v);
+        rowEl.appendChild(b);
+      });
+      viz.appendChild(rowEl);
+    });
+    return viz;
+  }
+  scene.items.forEach(function(v,i){
+    if(i>0&&(scene.kind==='list'||scene.kind==='queue'))viz.appendChild(el('span','arrow',isEn()?'→':'←'));
+    if(scene.kind==='list'){
+      var node=el('div','node'+(hi.indexOf(i)>=0?' hi':''));
+      node.appendChild(el('span','d',T(v)));
+      node.appendChild(el('span','n',v==='NULL'?'∅':'next'));
+      if(labels[i]){var w=el('div');w.style.textAlign='center';w.appendChild(node);var l=el('div','',T(labels[i]));l.style.cssText='color:var(--amber);font-size:12px;font-weight:700;margin-top:4px';w.appendChild(l);viz.appendChild(w);}
+      else viz.appendChild(node);
+    }else{
+      var b=el('div','box'+(hi.indexOf(i)>=0?' hi':''));
+      b.appendChild(el('span','',T(v)));
+      if(scene.kind==='array')b.appendChild(el('span','idx','['+i+']'));
+      if(labels[i])b.appendChild(el('span','lbl',T(labels[i])));
+      viz.appendChild(b);
+    }
+  });
+  return viz;
+}
+function initLab(lab){
+  if(!lab||!lab.dataset.lab||lab.dataset.done)return; lab.dataset.done='1';
+  var scenes=SCENES[lab.dataset.lab]||[];
+  var idx=0,timer=null,answered={};
+  var chipsBox=$('.scene-chips',lab),stage=$('.stage',lab),capT=$('.cap-title',lab),capX=$('.cap-text',lab),
+      count=$('.lab-count',lab),bar=$('.progress span',lab),pred=$('.predict',lab),
+      playBtn=$('[data-act="play"]',lab);
+  scenes.forEach(function(sc,i){
+    var c=el('button','scene-chip',T(sc.chip));c.type='button';
+    c.addEventListener('click',function(){stop();show(i)});
+    chipsBox.appendChild(c);
+  });
+  function gate(){var sc=scenes[idx];return sc.predict&&!answered[idx]}
+  function show(i){
+    idx=Math.max(0,Math.min(scenes.length-1,i));
+    var sc=scenes[idx];
+    stage.innerHTML='';stage.appendChild(buildViz(sc));
+    capT.textContent=T(sc.title);capX.textContent=T(sc.cap);
+    count.textContent=(idx+1)+' / '+scenes.length;
+    bar.style.width=((idx+1)/scenes.length*100)+'%';
+    $$('.scene-chip',chipsBox).forEach(function(c,j){c.classList.toggle('on',j===idx)});
+    pred.innerHTML='';
+    if(sc.predict){
+      pred.hidden=false;
+      pred.appendChild(el('b','',T('توقّع قبل ما تكمل: ')));
+      pred.appendChild(el('span','',T(sc.predict.q)));
+      var opts=el('div','opts');
+      sc.predict.opts.forEach(function(o,j){
+        var b=el('button','opt-btn',T(o));b.type='button';
+        if(answered[idx]!=null)b.classList.add(j===sc.predict.a?'right':(j===answered[idx]?'wrong':''));
+        b.addEventListener('click',function(){
+          answered[idx]=j;
+          $$('.opt-btn',opts).forEach(function(x,k){x.classList.remove('right','wrong');if(k===sc.predict.a)x.classList.add('right');else if(k===j)x.classList.add('wrong')});
+          var old=$('.why',pred);if(old)old.remove();
+          pred.appendChild(el('p','why',T(j===sc.predict.a?'صح. ':'مش دي. ')+T(sc.predict.why)));
+        });
+        opts.appendChild(b);
+      });
+      pred.appendChild(opts);
+      if(answered[idx]!=null)pred.appendChild(el('p','why',T(sc.predict.why)));
+    }else pred.hidden=true;
+  }
+  function stop(){if(timer){clearInterval(timer);timer=null;playBtn.textContent=T('▶ تشغيل الموشن')}}
+  playBtn.addEventListener('click',function(){
+    if(timer){stop();return}
+    if(idx>=scenes.length-1&&!gate())show(0);
+    playBtn.textContent=T('⏸ إيقاف');
+    timer=setInterval(function(){
+      if(gate()){stop();pred.scrollIntoView({behavior:'smooth',block:'center'});return}
+      if(idx>=scenes.length-1){stop();return}
+      show(idx+1);
+    },2800);
+  });
+  $('[data-act="next"]',lab).addEventListener('click',function(){
+    stop();
+    if(gate()){pred.scrollIntoView({behavior:'smooth',block:'center'});return}
+    show(idx+1);
+  });
+  $('[data-act="prev"]',lab).addEventListener('click',function(){stop();show(idx-1)});
+  show(0);
+}
+
+
+/* ---- Seniors shell: theme + page routing ---- */
+function applyTheme(t){
+  document.documentElement.dataset.theme=t;
+  var meta=document.querySelector('meta[name="theme-color"]');
+  if(meta)meta.setAttribute('content',t==='paper'?'#F4F6F9':'#11161C');
+  $$('.tg[data-theme]').forEach(function(b){b.classList.toggle('on',b.dataset.theme===t)});
+}
+$$('.tg[data-theme]').forEach(function(b){b.addEventListener('click',function(){applyTheme(b.dataset.theme)})});
+
+/* ---- Seniors shell: language ---- */
+var langOrig=new WeakMap(), langAttrOrig=new WeakMap();
+function langSkip(node){
+  /* narrowed: skip only the L(ar,en) pair and .toggles. No blanket .q/.nx skip. */
+  var par=node.parentElement;
+  if(!par) return false;
+  if(par.closest && par.closest('[data-en]')) return true;
+  var el=par;
+  while(el && el!==document.body){
+    if(el.classList){
+      if(el.classList.contains('toggles')) return true;
+      if(el.classList.contains('ar')||el.classList.contains('en')||el.classList.contains('bi-ar')||el.classList.contains('bi-en')){ window.__skippedPair=(window.__skippedPair||0)+1; return true; }
+    }
+    el=el.parentElement;
+  }
+  /* no sibling heuristic: a node is a pair half only when its own ancestor chain carries .ar/.en */
+  window.__paintEligible=(window.__paintEligible||0)+1;
+  return false;
+}
+window.__paintOne=function(node,en){
+    if(langSkip(node))return;
+    var raw=node.nodeValue, core=raw.trim();
+    if(!core)return;
+    if(en){
+      var m;
+      var __en=(LANG_EN[core]||(typeof window.__ENOF==='function'?window.__ENOF(core):null)||(typeof window.__E==='function'?window.__E(core):null));
+      if(__en){
+        if(!langOrig.has(node))langOrig.set(node,raw);
+        node.nodeValue=raw.replace(core,__en);
+      }else if(m=core.match(/^سؤال (\d+) من (\d+)$/)){
+        if(!langOrig.has(node))langOrig.set(node,raw);
+        node.nodeValue=raw.replace(core,'Question '+m[1]+' of '+m[2]);
+      }else if(m=core.match(/^سؤال (\d+)$/)){
+        if(!langOrig.has(node))langOrig.set(node,raw);
+        node.nodeValue=raw.replace(core,'Question '+m[1]);
+      }else if(core.indexOf('صح. ')===0&&LANG_EN[core.slice(4)]){
+        if(!langOrig.has(node))langOrig.set(node,raw);
+        node.nodeValue=raw.replace(core,'Correct. '+LANG_EN[core.slice(4)]);
+      }else if(core.indexOf('مش دي. ')===0&&LANG_EN[core.slice(7)]){
+        if(!langOrig.has(node))langOrig.set(node,raw);
+        node.nodeValue=raw.replace(core,'Not this one. '+LANG_EN[core.slice(7)]);
+      }
+    }else{
+      if(langOrig.has(node)){node.nodeValue=langOrig.get(node);return}
+      /* AR mode: never write. Only restore what this pass itself changed in EN. */
+    }
+  };
+function paintLang(en,__root){
+  var host=__root||document.body;
+  var walker=document.createTreeWalker(host,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,{
+    acceptNode:function(n){
+      if(n.nodeType===1){
+        if(n.tagName==='SECTION'&&n.classList&&n.classList.contains('page')&&!n.classList.contains('on')) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_SKIP;
+      }
+      return NodeFilter.FILTER_ACCEPT;
+    }});
+  while(walker.nextNode()) __paintOne(walker.currentNode,en);
+  var __al=host.querySelectorAll('[title],[aria-label]');
+  Array.prototype.forEach.call(__al,function(el){
+    ['title','aria-label'].forEach(function(attr){
+      var v=el.getAttribute(attr);if(!v)return;
+      var key=attr;
+      if(en&&LANG_EN[v]){
+        var rec=langAttrOrig.get(el)||{};if(!(key in rec))rec[key]=v;langAttrOrig.set(el,rec);
+        el.setAttribute(attr,LANG_EN[v]);
+      }else if(!en){
+        var rec2=langAttrOrig.get(el);
+        if(rec2&&key in rec2)el.setAttribute(attr,rec2[key]);
+        else if(LANG_AR[v])el.setAttribute(attr,LANG_AR[v]);
+      }
+    });
+  });
+}
+function applyLang(l){
+  document.documentElement.dataset.lang=l;
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==='ar')?'rtl':'ltr';
+  $$('.tg[data-lang]').forEach(function(b){b.classList.toggle('on',b.dataset.lang===l)});
+  paintLang(l==='en');
+}
+$$('.tg[data-lang]').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang)})});
+var __ly=window.scrollY,__tg=document.querySelector('.toggles');
+window.addEventListener('scroll',function(){var y=window.scrollY;if(__tg){__tg.classList.toggle('hide',y>90&&y>__ly);}__ly=y;},{passive:true});
+function go(id){
+  if(location.hash!=='#/'+id)location.hash='#/'+id;
+  else route();
+}
+window.go=go;
+;
+/* ---- lazy page loader: one .js per page, loaded on first visit, kept in memory ---- */
+var __DS_CACHE={},__DS_PENDING={},__PARKED={};
+function __dsMark(n){try{performance.mark(n);}catch(e){}}
+function __dsPark(sec){
+  if(!sec||__PARKED[sec.id])return;
+  var f=document.createDocumentFragment();
+  while(sec.firstChild)f.appendChild(sec.firstChild);
+  __PARKED[sec.id]=f;
+}
+function __dsUnpark(sec){
+  var f=__PARKED[sec.id];
+  if(!f)return;
+  sec.appendChild(f);delete __PARKED[sec.id];
+}
+function __dsApply(key){
+  var d=window.__DATA_STORE__[key];
+  if(!d)throw new Error('no data for '+key);
+  var sec=document.querySelector('section[data-mod="'+key+'"]');
+  if(!sec&&key!=='bank')throw new Error('no section for '+key);
+  __dsMark('ds:'+key+':apply0');
+  if(sec&&d.css){var st=document.createElement('style');st.setAttribute('data-css',key);st.textContent=d.css;document.head.appendChild(st);}
+  if(sec&&d.markup)sec.insertAdjacentHTML('beforeend',window.SM(d.markup));
+  __dsMark('ds:'+key+':markup');
+  if(sec&&d.dicts){for(var id in d.dicts){var el=document.createElement('script');el.type='application/json';el.id=id;el.textContent=JSON.stringify(d.dicts[id]);sec.appendChild(el);}window.__DS_DICTVER=(window.__DS_DICTVER||0)+1;}
+  __dsMark('ds:'+key+':dicts');
+  __dsMerge(d);
+  __dsMark('ds:'+key+':merge');
+  if(sec&&d.code){for(var i=0;i<d.code.length;i++){var sc=document.createElement('script');sc.setAttribute('data-code',key+':'+i);sc.textContent=d.code[i];sec.appendChild(sc);}}
+  __dsMark('ds:'+key+':code');
+  __DS_CACHE[key]=1;
+  if(key==='bank')window.__BANK_NEW=1;
+}
+function __dsEnsure(key){
+  if(__DS_CACHE[key])return Promise.resolve();
+  if(__DS_PENDING[key])return __DS_PENDING[key];
+  __DS_PENDING[key]=new Promise(function(res,rej){
+    var sc=document.createElement('script');
+    sc.src='data/'+key+'.js';
+    __dsMark('ds:'+key+':fetch0');
+    sc.onload=function(){__dsMark('ds:'+key+':script');try{__dsApply(key);res();}catch(e){rej(e);}};
+    sc.onerror=function(){rej(new Error('failed to load data/'+key+'.js'));};
+    document.head.appendChild(sc);
+  });
+  return __DS_PENDING[key];
+}
+function __dsEnter(id){
+  var sec=document.getElementById('page-'+id);if(!sec)return;
+  __dsMark('ds:'+id+':enter0');
+  __dsUnpark(sec);
+  var all=document.querySelectorAll('section.page'),i,p;
+  for(i=0;i<all.length;i++){p=all[i];p.classList.toggle('on',p===sec);}
+  for(i=0;i<all.length;i++){p=all[i];if(p!==sec)__dsPark(p);}
+  __dsMark('ds:'+id+':park');
+  var rail=document.querySelectorAll('.rail [data-go]');
+  for(i=0;i<rail.length;i++)rail[i].classList.toggle('on',rail[i].getAttribute('data-go')===id);
+  window.scrollTo(0,0);
+  try{if(window.__buildTrackers)window.__buildTrackers();if(window.__bindIdeaHeads&&id.indexOf('ch-')===0)window.__bindIdeaHeads(id);}catch(e){}
+  __dsMark('ds:'+id+':trackers');
+  try{var lab=sec.querySelector('.lab.ds-player');if(lab&&typeof initLab==='function')initLab(lab);}catch(e){}
+  __dsMark('ds:'+id+':lab');
+  try{window.__SCANNED=window.__SCANNED||{};var __sc=(window.__SCANS||{})[id];
+      if(__sc&&!window.__SCANNED[id]){__sc();window.__SCANNED[id]=1;}}catch(e){}
+  __dsMark('ds:'+id+':scan');
+  try{
+    window.__PGL=window.__PGL||{};
+    var __cur=document.documentElement.getAttribute('data-lang')||'ar';
+    if(window.__PGL[id]!==__cur&&typeof paintLang==='function'){paintLang(__cur==='en',sec);window.__PGL[id]=__cur;}
+  }catch(e){}
+  __dsMark('ds:'+id+':paint');
+  try{requestAnimationFrame(function(){__dsMark('ds:'+id+':frame');});}catch(e){}
+}
+window.__onPage=function(id){try{var p=document.getElementById('page-'+id);return !!(p&&p.classList.contains('on'));}catch(e){return false;}};
+function route(){
+  var id=(location.hash.replace(/^#\//,'')||'home');
+  var sec=document.getElementById('page-'+id);
+  if(!sec){id='home';sec=document.getElementById('page-home');}
+  if(!sec)return;
+  var need=[],mod=sec.getAttribute('data-mod'),dep=sec.getAttribute('data-dep');
+  if(mod&&!__DS_CACHE[mod])need.push(mod);
+  if(dep&&!__DS_CACHE[dep])need.push(dep);
+  __dsMark('ds:'+id+':route0');
+  if(need.length){
+    Promise.all(need.map(__dsEnsure)).then(function(){
+      __dsEnter(id);if(window.__onMount){try{window.__onMount(id);}catch(e){}}
+      if(window.__BANK_NEW&&typeof window.__quizSetup==='function'){window.__BANK_NEW=0;try{window.__quizSetup();}catch(e){console.error('quiz setup re-render failed:',e&&e.message);}}
+    },function(e){
+      try{console.error('page load failed:',e&&e.message||e);}catch(_e){}
+      __dsEnter(id);if(window.__onMount){try{window.__onMount(id);}catch(e){}}
+    });
+    return;
+  }
+  __dsEnter(id);if(window.__onMount){try{window.__onMount(id);}catch(e){}}
+}
+
+;
+
+document.addEventListener('click',function(e){var b=e.target.closest?e.target.closest('[data-go]'):null;if(b)go(b.getAttribute('data-go'));},true);
+window.addEventListener('hashchange',route);
+
+
+document.addEventListener('click',function(e){
+  var a=e.target.closest?e.target.closest('[data-nx-go]'):null;
+  if(!a)return;e.preventDefault();
+  var t=document.getElementById(a.getAttribute('data-nx-go'));
+  if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+/* ---- mixed simulation ---- */
+var __simGo=$('#sim-go');if(__simGo)__simGo.addEventListener('click',function(){
+  var n=parseInt($('#sim-count').value,10);
+  var pool=[];
+  Object.keys(QDATA).forEach(function(k){QDATA[k].forEach(function(q){pool.push(q)})});
+  for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=pool[i];pool[i]=pool[j];pool[j]=t}
+  var box=$('#sim-box');box.innerHTML='';
+  pool.slice(0,n).forEach(function(item,i){
+    var wrap=el('div','qwrap');
+    var head=el('div','q-head');
+    head.appendChild(el('span','q-num',isEn()?('Question '+(i+1)+' of '+n):('سؤال '+(i+1)+' من '+n)));
+    head.appendChild(el('span','q-src',T(item.s)));
+    wrap.appendChild(head);
+    var holder=el('div');holder.innerHTML=window.SM(item.h);wrap.appendChild(holder);
+    box.appendChild(wrap);
+  });
+  box.scrollIntoView({behavior:'smooth',block:'start'});
+});
+
+
+;
+
+/* Interactive Seniors questions: options are clickable with instant
+   correct/wrong grading. The answer letter is read from the question's own
+   answer box ("A) ..."), so wording and answers stay exactly as they are.
+   Essay questions keep the show-answer box; the few multiple-choice
+   questions whose original paper has no answer key are marked as picked
+   only, never auto-graded. */
+(function(){
+  function answerLetter(q){
+    var ar=q.querySelector('.ans .ar');
+    var t=ar?ar.textContent.trim():'';
+    var m=t.match(/^([A-E])\s*\)/);
+    return m?m[1]:null;
+  }
+  function enhance(root){
+    var qs=(root.querySelectorAll?root.querySelectorAll('.qwrap .q[data-qid]'):[]);
+    qs.forEach(function(q){
+      if(q.dataset.qInteractive)return;
+      var opts=q.querySelectorAll(':scope .opt');
+      if(opts.length<2)return;
+      q.dataset.qInteractive='1';
+      opts.forEach(function(o){
+        o.setAttribute('role','button');
+        o.setAttribute('tabindex','0');
+        o.setAttribute('aria-pressed','false');
+      });
+      var fb=document.createElement('div');
+      fb.className='q-feedback';
+      fb.setAttribute('aria-live','polite');
+      var box=q.querySelector('.ansbox');
+      if(box)box.parentNode.insertBefore(fb,box);else q.appendChild(fb);
+    });
+  }
+  function grade(opt){
+    var q=opt.closest('.q[data-qid]');
+    if(!q)return;
+    var opts=[].slice.call(q.querySelectorAll(':scope .opt'));
+    var letterOf=function(o){var ol=o.querySelector('.ol');return ol?ol.textContent.trim():'';};
+    var picked=letterOf(opt);
+    var correct=answerLetter(q);
+    opts.forEach(function(o){
+      o.classList.remove('picked','is-correct','is-wrong');
+      o.setAttribute('aria-pressed',o===opt?'true':'false');
+    });
+    opt.classList.add('picked');
+    var fb=q.querySelector('.q-feedback');
+    if(fb){
+      fb.classList.remove('ok','bad');
+      if(correct&&picked===correct){
+        opt.classList.add('is-correct');
+        fb.classList.add('on','ok');
+        fb.innerHTML='<span class="ar">صح ✓ — أحسنت. الإجابة والشرح تحت.</span><span class="en">Correct ✓ — well done. The answer and explanation are below.</span>';
+      }else if(correct){
+        opt.classList.add('is-wrong');
+        opts.forEach(function(o){if(letterOf(o)===correct)o.classList.add('is-correct');});
+        fb.classList.add('on','bad');
+        fb.innerHTML='<span class="ar">غلط ✗ — الإجابة الصح هي '+correct+' (متعلم عليها بالأخضر)، وشرحها تحت.</span><span class="en">Wrong ✗ — the correct answer is '+correct+' (marked in green), explained below.</span>';
+      }else{
+        fb.classList.add('on');
+        fb.innerHTML='<span class="ar">اخترت '+picked+' — الورقة الأصلية مطبوعة من غير مفتاح إجابة، فالسؤال ده مفيهوش تصحيح تلقائي.</span><span class="en">You picked '+picked+' — the original paper prints no answer key, so this one is not auto-graded.</span>';
+      }
+    }
+    var box=q.querySelector('.ansbox');
+    if(box)box.open=true;
+  }
+  document.addEventListener('click',function(e){
+    var opt=e.target.closest?e.target.closest('.qwrap .q[data-qid] .opt'):null;
+    if(opt)grade(opt);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'&&e.key!==' ')return;
+    var opt=e.target.closest?e.target.closest('.qwrap .q[data-qid] .opt'):null;
+    if(opt){e.preventDefault();grade(opt);}
+  });
+  enhance(document);
+  new MutationObserver(function(muts){
+    muts.forEach(function(m){
+      m.addedNodes.forEach(function(n){
+        if(n.nodeType===1)enhance(n.parentNode||document);
+      });
+    });
+  }).observe(document.body,{childList:true,subtree:true});
+})();
+
+;
+
+/* Taskbar restored: trace drills (verbatim from Seniors), mistakes notebook
+   for this session, and the simulation icon scrolling to the sim bar. */
+(function(){
+  document.querySelectorAll('.dsx-drill').forEach(function(d){
+    var steps=d.querySelectorAll('.dsx-steps li'), ans=d.querySelector('.dsx-ans'), i=0;
+    var nx=d.querySelector('.dsx-next'), rs=d.querySelector('.dsx-reset');
+    if(nx) nx.addEventListener('click', function(){ if(i<steps.length){ steps[i].classList.add('on'); i++; if(i===steps.length && ans) ans.classList.add('on'); } });
+    if(rs) rs.addEventListener('click', function(){ i=0; steps.forEach(function(s){s.classList.remove('on');}); if(ans) ans.classList.remove('on'); });
+  });
+})();
+(function(){
+  var WRONG={}, ORDER=[];
+  function answerLetter(q){
+    var ar=q.querySelector('.ans .ar');
+    var m=ar?ar.textContent.trim().match(/^([A-E])\s*\)/):null;
+    return m?m[1]:null;
+  }
+  function cleanClone(q){
+    var c=q.cloneNode(true);
+    c.removeAttribute('data-q-interactive');
+    var fb=c.querySelector('.q-feedback'); if(fb)fb.remove();
+    c.querySelectorAll('.opt').forEach(function(o){
+      o.classList.remove('picked','is-correct','is-wrong');
+      o.setAttribute('aria-pressed','false');
+    });
+    var box=c.querySelector('.ansbox'); if(box)box.removeAttribute('open');
+    return c.outerHTML;
+  }
+  document.addEventListener('click',function(e){
+    var opt=e.target.closest?e.target.closest('.qwrap .q[data-qid] .opt'):null;
+    if(!opt)return;
+    var q=opt.closest('.q[data-qid]'); if(!q)return;
+    if(q.closest('#page-mistakes'))return;
+    var correct=answerLetter(q); if(!correct)return;
+    var ol=opt.querySelector('.ol');
+    var picked=ol?ol.textContent.trim():'';
+    var qid=q.getAttribute('data-qid');
+    if(picked===correct){
+      if(WRONG[qid]){delete WRONG[qid];ORDER=ORDER.filter(function(x){return x!==qid});}
+    }else if(!WRONG[qid]){
+      WRONG[qid]=cleanClone(q); ORDER.push(qid);
+    }
+  });
+  function renderMistakes(){
+    var list=document.getElementById('mis-list');
+    var count=document.getElementById('mis-count');
+    if(!list)return;
+    var en=document.documentElement.getAttribute('data-lang')==='en';
+    if(count)count.textContent=ORDER.length?(en?(ORDER.length+' wrong to redo'):(ORDER.length+' سؤال غلط تعيده')):'';
+    if(!ORDER.length){
+      list.innerHTML='<div class="mis-empty"><span class="ar">لسه مفيش أخطاء متسجلة في الجلسة دي. حل أسئلة المحاضرات، وأي سؤال تغلط فيه هيظهر هنا.</span><span class="en">No mistakes recorded yet in this session. Answer chapter questions and any you miss will appear here.</span></div>';
+      return;
+    }
+    list.innerHTML='';
+    ORDER.forEach(function(qid){
+      var wrap=document.createElement('div');
+      wrap.className='qwrap';
+      wrap.innerHTML=WRONG[qid];
+      list.appendChild(wrap);
+    });
+  }
+  function maybeRender(){
+    if((location.hash||'').replace(/^#\//,'')==='mistakes')renderMistakes();
+  }
+  window.addEventListener('hashchange',maybeRender);
+  maybeRender();
+  var clear=document.getElementById('mis-clear');
+  if(clear)clear.addEventListener('click',function(){WRONG={};ORDER=[];renderMistakes();});
+  document.querySelectorAll('[data-scroll]').forEach(function(b){
+    b.addEventListener('click',function(){
+      setTimeout(function(){
+        var t=document.getElementById(b.getAttribute('data-scroll'));
+        if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+      },80);
+    });
+  });
+})();
+
+;
+
+/* Random quiz from the question bank + per-chapter Tracker panel.
+   Questions come from QDATA exactly as stored (wording and answers
+   untouched), drawn at random with no repeats inside one quiz.
+   Progress is kept in memory for this session only. */
+(function(){
+'use strict';
+var PAPERS=['بنك أسئلة 2021','امتحان فاينل 100 سؤال','امتحان فاينل حسب الموضوع','امتحان فاينل 40 سؤال','امتحان فاينل 2022','امتحان فاينل مقالي'];
+function B(ar,en){return '<span class="ar">'+ar+'</span><span class="en">'+en+'</span>'}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+window.SM_TAGS={header:1,footer:1,article:1,aside:1,main:1,figure:1,blockquote:1,caption:1,col:1,colgroup:1,time:1,audio:1,video:1,source:1,iframe:1,noscript:1,template:1,style:1,link:1,meta:1,title:1,script:1,head:1,body:1,html:1,a:1,abbr:1,b:1,br:1,button:1,circle:1,code:1,dd:1,defs:1,details:1,div:1,dl:1,dt:1,em:1,figcaption:1,figure:1,g:1,h1:1,h2:1,h3:1,h4:1,h5:1,h6:1,hr:1,i:1,img:1,input:1,label:1,li:1,line:1,mark:1,nav:1,ol:1,option:1,p:1,path:1,polygon:1,polyline:1,pre:1,rect:1,section:1,select:1,small:1,span:1,strong:1,sub:1,summary:1,sup:1,svg:1,table:1,tbody:1,td:1,text:1,textarea:1,tfoot:1,th:1,thead:1,tr:1,tspan:1,u:1,ul:1,use:1};
+window.SM=function(h){return String(h).replace(/<(\/?)([A-Za-z][A-Za-z0-9-]*)/g,function(m0,sl,name){return window.SM_TAGS[name.toLowerCase()]?m0:'&lt;'+sl+name;});};
+
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function fmt(sec){sec=Math.max(0,Math.round(sec));var h=Math.floor(sec/3600),m=Math.floor(sec%3600/60),s=sec%60;
+  var mm=(h&&m<10?'0':'')+m,ss=(s<10?'0':'')+s;return (h?h+':':'')+mm+':'+ss}
+
+/* ---------- shared index: ideas in chapter order, basic -> traps ---------- */
+var IDEAS=[],IDEA_BY_KEY={},QID2IDEA={},CH_TITLES={},QINDEX=null;
+function bandOf(f){return f<=0.34?'easy':(f<=0.67?'med':'hard')}
+function buildIdeas(){
+  if(IDEAS.length)return;
+  if(window.__IDEAS_INDEX){var X=window.__IDEAS_INDEX,k2,q2,i3;
+    for(k2 in X.titles)CH_TITLES[k2]=X.titles[k2];
+    for(q2 in X.qid2idea)QID2IDEA[q2]=X.qid2idea[q2];
+    for(i3=0;i3<X.ideas.length;i3++){var o3=X.ideas[i3];o3.head=null;IDEAS.push(o3);IDEA_BY_KEY[o3.key]=o3;}
+    return;}
+  for(var c=1;c<=8;c++){
+    var ch='ch-0'+c,page=document.getElementById('page-'+ch);
+    if(!page)continue;
+    var h1=page.querySelector('.chead h1');
+    CH_TITLES[ch]=h1?h1.textContent.trim():ch;
+    var heads=Array.prototype.slice.call(page.querySelectorAll('.idea-head[data-idea]'));
+    heads.forEach(function(head,i){
+      var key=head.getAttribute('data-idea');
+      var tEl=head.querySelector('.idea-title');
+      var __arEl=tEl?tEl.querySelector(".ar"):null; var title=(__arEl?__arEl.textContent:(tEl?tEl.textContent:key)).trim();
+      var items=(typeof QDATA!=='undefined'&&QDATA[key])||[];
+      var paperCount=0,paperKinds={};
+      items.forEach(function(it){
+        if(PAPERS.indexOf(it.s)>=0){paperCount++;paperKinds[it.s]=1}
+        var m=/data-qid="([^"]+)"/.exec(it.h);if(m)QID2IDEA[m[1]]=key;
+      });
+      var idea={key:key,ch:ch,idx:i,head:head,titleAr:title,
+        titleEn:(typeof LANG_EN!=='undefined'&&LANG_EN[title])||title,
+        total:items.length,paperCount:paperCount,
+        paperKinds:Object.keys(paperKinds).length,
+        band:bandOf(heads.length>1?i/(heads.length-1):0)};
+      IDEAS.push(idea);IDEA_BY_KEY[key]=idea;
+    });
+  }
+}
+function buildQIndex(){
+  buildIdeas();
+  if(QINDEX&&!window.__QDATA_DIRTY)return QINDEX;window.__QDATA_DIRTY=0;
+  QINDEX=[];
+  var holder=document.createElement('div');
+  IDEAS.forEach(function(idea){
+    ((typeof QDATA!=='undefined'&&QDATA[idea.key])||[]).forEach(function(it){
+      holder.innerHTML=window.SM(it.h);
+      var q=holder.querySelector('.q[data-qid]');
+      if(!q)return;
+      var opts=q.querySelectorAll('.opt');
+      var ar=q.querySelector('.ans .ar');
+      var m=ar?ar.textContent.trim().match(/^([A-E])\s*\)/):null;
+      var clone=q.cloneNode(true);
+      var box=clone.querySelector('.ansbox');if(box)box.remove();
+      var textKey=clone.textContent.replace(/\s+/g,' ').trim();
+      QINDEX.push({idea:idea,item:it,qid:q.getAttribute('data-qid'),
+        type:opts.length>=2?(m?'key':'nokey'):'essay',
+        answer:m?m[1]:null,textKey:textKey});
+    });
+  });
+  return QINDEX;
+}
+/* exact drawable counts: unique question texts (drawQuestions de-dupes),
+   intersected by selected sources and level */
+function srcNameOf(q){return q.item.s}
+function uniqueCount(list){
+  var seen={},n=0;
+  list.forEach(function(q){if(!seen[q.textKey]){seen[q.textKey]=1;n++}});
+  return n;
+}
+function poolFor(level,srcIds){
+  return buildQIndex().filter(function(q){
+    return srcIds.indexOf(srcNameOf(q))>=0&&(level==='mixed'||q.idea.band===level);
+  });
+}
+function levelCounts(srcIds){
+  var n={};
+  ['easy','med','hard','mixed'].forEach(function(l){n[l]=poolFor(l,srcIds).length});
+  return n;
+}
+function sourceCountAt(srcName,level){return poolFor(level,[srcName]).length}
+
+/* ---------- progress (session only) ---------- */
+var attempted={},correctSet={};
+function markAttempted(qid,correct){
+  if(!qid)return;
+  attempted[qid]=1;
+  if(correct===true)correctSet[qid]=1;
+  var idea=IDEA_BY_KEY[QID2IDEA[qid]];
+  if(idea)renderTracker(idea.ch);
+}
+document.addEventListener('click',function(e){
+  var opt=e.target.closest?e.target.closest('.q[data-qid] .opt'):null;
+  if(!opt)return;
+  if(quiz.running&&opt.closest('#quiz-list'))return; /* quiz picks handled below */
+  var q=opt.closest('.q[data-qid]');
+  var ar=q.querySelector('.ans .ar');
+  var m=ar?ar.textContent.trim().match(/^([A-E])\s*\)/):null;
+  var ol=opt.querySelector('.ol');
+  var picked=ol?ol.textContent.trim():'';
+  markAttempted(q.getAttribute('data-qid'),m?picked===m[1]:null);
+});
+
+/* ---------- Tracker panel per chapter ---------- */
+var trackers={}; /* ch -> {el,cur,items:[buttons]} */
+function ideaDone(idea){
+  var items=(typeof QDATA!=='undefined'&&QDATA[idea.key])||[],done=0;
+  items.forEach(function(it){
+    var m=/data-qid="([^"]+)"/.exec(it.h);
+    if(m&&attempted[m[1]])done++;
+  });
+  return done;
+}
+function buildTrackers(){
+  buildIdeas();
+  for(var c=1;c<=8;c++){
+    (function(ch,num){
+      var page=document.getElementById('page-'+ch);
+      if(!page||trackers[ch])return;
+      var ideas=IDEAS.filter(function(i){return i.ch===ch});
+      if(!ideas.length)return;
+      var aside=document.createElement('aside');
+      aside.className='trk';aside.id='trk-'+ch;
+      aside.setAttribute('aria-label','Tracker');
+      var listHtml=ideas.map(function(idea,i){
+        return '<button type="button" class="trk-item" data-trk-idx="'+i+'">'
+          +'<span class="trk-dot"></span>'
+          +'<span class="trk-t">'+B(esc(idea.titleAr),esc(idea.titleEn))+'</span>'
+          +'<span class="trk-cnt"></span></button>';
+      }).join('');
+      aside.innerHTML=
+        '<div class="trk-head"><span class="trk-pos"></span>'
+        +B('المتتبّع · محاضرة '+num,'Tracker · Chapter '+num)+'</div>'
+        +'<div class="trk-title"></div>'
+        +'<div class="trk-stat"></div>'
+        +'<div class="trk-pct"></div>'
+        +'<div class="trk-track"><div class="trk-fill"></div></div>'
+        +'<div class="trk-list">'+listHtml+'</div>'
+        +'<div class="trk-foot"><span class="trk-total"></span>'
+        +'<button type="button" class="trk-reset">'+B('تصفير','Reset')+'</button></div>';
+      var chead=page.querySelector('.chead');
+      if(chead&&chead.parentNode)chead.parentNode.insertBefore(aside,chead.nextSibling);
+      else page.appendChild(aside);
+      trackers[ch]={el:aside,cur:0,ideas:ideas,
+        items:Array.prototype.slice.call(aside.querySelectorAll('.trk-item'))};
+      aside.querySelector('.trk-list').addEventListener('click',function(e){
+        var btn=e.target.closest?e.target.closest('.trk-item'):null;
+        if(!btn)return;
+        var i=parseInt(btn.getAttribute('data-trk-idx'),10);
+        setCurrent(ch,i);
+        openIdea(ideas[i]);
+      });
+      aside.querySelector('.trk-reset').addEventListener('click',function(){resetChapter(ch)});
+      renderTracker(ch);
+    })('ch-0'+c,c);
+  }
+}
+function openAncestors(el){
+  var n=el.parentElement;
+  while(n){if(n.tagName==='DETAILS')n.open=true;n=n.parentElement}
+}
+function openIdea(idea){
+  var head=idea.head;if(!head)return;
+  openAncestors(head);
+  if(head.getAttribute('aria-expanded')!=='true')head.click();
+  head.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function setCurrent(ch,i){
+  var tr=trackers[ch];if(!tr||tr.cur===i)return;
+  tr.cur=i;renderTracker(ch);
+}
+function renderTracker(ch){
+  var tr=trackers[ch];if(!tr)return;
+  var ideas=tr.ideas,cur=ideas[tr.cur];
+  var totalAll=0,doneAll=0;
+  ideas.forEach(function(idea,i){
+    var done=ideaDone(idea);
+    totalAll+=idea.total;doneAll+=done;
+    var btn=tr.items[i];if(!btn)return;
+    btn.classList.toggle('cur',i===tr.cur);
+    btn.classList.toggle('done',idea.total>0&&done>=idea.total);
+    btn.classList.toggle('part',done>0&&done<idea.total);
+    btn.querySelector('.trk-dot').textContent=(idea.total>0&&done>=idea.total)?'✓':'';
+    btn.querySelector('.trk-cnt').textContent=done+'/'+idea.total;
+  });
+  var pct=totalAll?Math.round(doneAll/totalAll*100):0;
+  tr.el.querySelector('.trk-pos').textContent='('+(tr.cur+1)+'/'+ideas.length+')';
+  tr.el.querySelector('.trk-title').innerHTML=B(esc(cur.titleAr),esc(cur.titleEn));
+  tr.el.querySelector('.trk-stat').innerHTML=
+    (cur.paperCount
+      ?B('الجزئية دي: <b>'+cur.paperCount+'</b> من <b>362</b> سؤال · في <b>'+cur.paperKinds+'</b> من <b>6</b> أوراق',
+         'This topic: <b>'+cur.paperCount+'</b> of <b>362</b> questions · in <b>'+cur.paperKinds+'</b> of <b>6</b> papers')
+      :B('الجزئية دي: مفيش أسئلة منها في الـ<b>6</b> أوراق (<b>0</b> من <b>362</b>)',
+         'This topic: no questions in the <b>6</b> papers (<b>0</b> of <b>362</b>)'))
+    +'<span class="trk-note">'+B('تكرار الأسئلة في الـ6 أوراق بس، مش توقع لامتحان.',
+      'Past frequency across the 6 papers only, not an exam prediction.')+'</span>';
+  tr.el.querySelector('.trk-pct').innerHTML=
+    B('<b>'+pct+'%</b> من الشابتر خلص','<b>'+pct+'%</b> of chapter done');
+  tr.el.querySelector('.trk-fill').style.width=pct+'%';
+  tr.el.querySelector('.trk-total').innerHTML=
+    B('أسئلة الشابتر: ','Chapter questions: ')+'<span class="trk-cnt">'+doneAll+'/'+totalAll+'</span>';
+}
+function resetChapter(ch){
+  var tr=trackers[ch];if(!tr)return;
+  tr.ideas.forEach(function(idea){
+    ((typeof QDATA!=='undefined'&&QDATA[idea.key])||[]).forEach(function(it){
+      var m=/data-qid="([^"]+)"/.exec(it.h);
+      if(m){delete attempted[m[1]];delete correctSet[m[1]]}
+    });
+  });
+  var page=document.getElementById('page-'+ch);
+  if(page){
+    page.querySelectorAll('.q[data-qid] .opt').forEach(function(o){
+      o.classList.remove('picked','is-correct','is-wrong');
+      o.setAttribute('aria-pressed','false');
+    });
+    page.querySelectorAll('.q-feedback').forEach(function(f){
+      f.classList.remove('on','ok','bad');f.innerHTML='';
+    });
+  }
+  renderTracker(ch);
+}
+/* current topic follows scroll + manual toggle opens */
+var scrollTick=false;
+window.addEventListener('scroll',function(){
+  if(scrollTick)return;scrollTick=true;
+  requestAnimationFrame(function(){
+    scrollTick=false;
+    var id=(location.hash||'').replace(/^#\//,'');
+    var tr=trackers[id];if(!tr)return;
+    var best=tr.cur;
+    tr.ideas.forEach(function(idea,i){
+      if(!idea.head)return;var r=idea.head.getBoundingClientRect();
+      if(r.height>0&&r.top<200)best=i;
+    });
+    setCurrent(id,best);
+  });
+},{passive:true});
+document.addEventListener('click',function(e){
+  var head=e.target.closest?e.target.closest('.idea-head[data-idea]'):null;
+  if(!head)return;
+  var idea=IDEA_BY_KEY[head.getAttribute('data-idea')];
+  if(idea)setCurrent(idea.ch,idea.idx);
+});
+
+/* ---------- random quiz ---------- */
+var LEVELS=[
+  {id:'easy',ar:'سهل',en:'Easy',dAr:'أفكار أول كل شابتر: التعريفات والأساسيات',dEn:'Opening ideas of each chapter: definitions and basics',sec:60},
+  {id:'med',ar:'متوسط',en:'Medium',dAr:'أفكار النص: العمليات والتطبيقات والحسابات',dEn:'Middle ideas: operations, applications and calculations',sec:75},
+  {id:'hard',ar:'صعب',en:'Hard',dAr:'آخر الأفكار: الفخاخ والتدريب الشامل',dEn:'Closing ideas: traps and comprehensive practice',sec:90},
+  {id:'mixed',ar:'مختلط',en:'Mixed',dAr:'كل المستويات من المصادر المختارة',dEn:'Every level from the selected sources',sec:75}
+];
+/* every source actually tagged on the questions (item.s), nothing invented */
+var SOURCES=[
+  {id:'أسئلة الشابتر',en:'Chapter questions'},
+  {id:'بنك أسئلة 2021',en:'Question bank 2021'},
+  {id:'امتحان فاينل 100 سؤال',en:'Final exam — 100 questions'},
+  {id:'امتحان فاينل حسب الموضوع',en:'Final exam by topic'},
+  {id:'امتحان فاينل 40 سؤال',en:'Final exam — 40 questions'},
+  {id:'امتحان فاينل 2022',en:'Final exam 2022'},
+  {id:'امتحان فاينل مقالي',en:'Final exam — essay'},
+  {id:'تدريب: الخوارزمية بتعمل إيه؟',en:'Practice: what does the algorithm do?'}
+];
+var FINAL_SOURCES=['امتحان فاينل 100 سؤال','امتحان فاينل حسب الموضوع','امتحان فاينل 40 سؤال','امتحان فاينل 2022','امتحان فاينل مقالي'];
+var SOURCE_PRESETS=[
+  {id:'all',ar:'الكل',en:'All sources',srcs:SOURCES.map(function(s){return s.id})},
+  {id:'papers',ar:'الامتحانات السابقة',en:'Past final exams',srcs:FINAL_SOURCES.slice()},
+  {id:'bank',ar:'بنك الأسئلة 2021',en:'Question bank 2021',srcs:['بنك أسئلة 2021']},
+  {id:'chapter',ar:'أسئلة الشابتر',en:'Chapter questions',srcs:['أسئلة الشابتر']}
+];
+var quiz={level:'mixed',count:20,timeMode:'level',running:false,items:[],
+  sources:SOURCES.map(function(s){return s.id}),
+  picks:{},essay:{},self:{},endAt:0,totalSec:0,startedAt:0,timerId:null,confirming:false};
+function availableCount(){return uniqueCount(poolFor(quiz.level,quiz.sources))}
+function effectiveCount(){return Math.min(quiz.count,availableCount())}
+function sameSrcs(a,b){
+  if(a.length!==b.length)return false;
+  return a.every(function(s){return b.indexOf(s)>=0});
+}
+function sourcesSummaryAr(){
+  if(sameSrcs(quiz.sources,SOURCE_PRESETS[0].srcs))return 'كل المصادر';
+  if(sameSrcs(quiz.sources,FINAL_SOURCES))return 'الامتحانات السابقة';
+  return quiz.sources.join(' + ');
+}
+function sourcesSummaryEn(){
+  if(sameSrcs(quiz.sources,SOURCE_PRESETS[0].srcs))return 'All sources';
+  if(sameSrcs(quiz.sources,FINAL_SOURCES))return 'Past final exams';
+  return quiz.sources.map(function(id){
+    var s=SOURCES.filter(function(x){return x.id===id})[0];return s?s.en:id;
+  }).join(' + ');
+}
+function levelOf(id){return LEVELS.filter(function(l){return l.id===id})[0]}
+function perQuestionSec(){
+  if(quiz.timeMode==='none')return 0;
+  if(quiz.timeMode==='60')return 60;
+  if(quiz.timeMode==='120')return 120;
+  return levelOf(quiz.level).sec;
+}
+function renderSetup(){
+  var box=document.getElementById('quiz-setup');
+  if(!box)return;
+  var counts=levelCounts(quiz.sources);
+  var avail=availableCount();
+  var eff=Math.min(quiz.count,avail);
+  var lvName=levelOf(quiz.level);
+  var presets=SOURCE_PRESETS.map(function(pr){
+    var on=sameSrcs(quiz.sources,pr.srcs);
+    var n=poolFor(quiz.level,pr.srcs).length;
+    return '<button type="button" data-qpreset="'+pr.id+'" class="'+(on?'on':'')+'" aria-pressed="'+on+'">'
+      +B(pr.ar,pr.en)+' <span class="preset-n">'+n+'</span></button>';
+  }).join('');
+  var srcs=SOURCES.map(function(s){
+    var on=quiz.sources.indexOf(s.id)>=0;
+    var total=sourceCountAt(s.id,'mixed');
+    var atLevel=quiz.level==='mixed'?total:sourceCountAt(s.id,quiz.level);
+    var nTxt=quiz.level==='mixed'
+      ?B(total+' سؤال',total+' questions')
+      :B(atLevel+' من '+total+' سؤال في المستوى ده',atLevel+' of '+total+' questions at this level');
+    return '<button type="button" data-qsrc="'+esc(s.id)+'" class="'+(on?'on':'')+'" aria-pressed="'+on+'">'
+      +'<span class="src-top"><span class="src-check" aria-hidden="true">✓</span>'
+      +'<span class="src-t">'+B(esc(s.id),esc(s.en))+'</span></span>'
+      +'<span class="src-n">'+nTxt+'</span></button>';
+  }).join('');
+  var lv=LEVELS.map(function(l){
+    return '<button type="button" data-qlevel="'+l.id+'" class="'+(quiz.level===l.id?'on':'')+'" aria-pressed="'+(quiz.level===l.id)+'">'
+      +'<span class="lv-t">'+B(l.ar,l.en)+'</span>'
+      +'<span class="lv-d">'+B(l.dAr,l.dEn)+'</span>'
+      +'<span class="lv-n">'+B(counts[l.id]+' سؤال متاح من المصادر المختارة',counts[l.id]+' questions available from the selected sources')+'</span></button>';
+  }).join('');
+  var cn=[10,20,30,50].map(function(n){
+    var over=n>avail;
+    return '<button type="button" data-qcount="'+n+'" class="'+(quiz.count===n?'on':'')+(over?' over':'')+'" aria-pressed="'+(quiz.count===n)+'">'+n+'</button>';
+  }).join('');
+  var tm=[['level','حسب المستوى','By level'],['60','دقيقة للسؤال','1 min per question'],
+          ['120','دقيقتين للسؤال','2 min per question'],['none','من غير تايمر','No timer']].map(function(t){
+    return '<button type="button" data-qtime="'+t[0]+'" class="'+(quiz.timeMode===t[0]?'on':'')+'" aria-pressed="'+(quiz.timeMode===t[0])+'">'+B(t[1],t[2])+'</button>';
+  }).join('');
+  var per=perQuestionSec();
+  var warn='';
+  if(avail===0){
+    warn=B('مفيش أسئلة متاحة بالاختيار ده: اختار مصدر واحد على الأقل أو غيّر المستوى عشان تبدأ.',
+           'No questions are available with this selection: pick at least one source or change the level to start.');
+  }else if(eff<quiz.count){
+    warn=B('المتاح بالاختيار ده '+avail+' سؤال بس، فالاختبار هيبقى '+eff+' سؤال بدل '+quiz.count+'. زوّد مصادر أو غيّر المستوى لو عايز العدد كامل.',
+           'Only '+avail+' questions are available with this selection, so the quiz will have '+eff+' questions instead of '+quiz.count+'. Add sources or change the level for the full count.');
+  }
+  box.innerHTML=
+    '<div class="quiz-group"><p class="quiz-glabel">'+B('مصادر الأسئلة','Question sources')
+    +'<span class="quiz-hint">'+B('اختار مصدر أو أكتر، والعدد بيتحدث مع المستوى','Pick one or more sources; counts update with the level')+'</span></p>'
+    +'<div class="quiz-seg quiz-presets">'+presets+'</div>'
+    +'<div class="quiz-seg quiz-sources">'+srcs+'</div></div>'
+    +'<div class="quiz-group"><p class="quiz-glabel">'+B('المستوى','Level')+'</p>'
+    +'<div class="quiz-seg quiz-levels">'+lv+'</div></div>'
+    +'<div class="quiz-group"><p class="quiz-glabel">'+B('عدد الأسئلة','Number of questions')+'</p>'
+    +'<div class="quiz-seg">'+cn+'</div></div>'
+    +'<div class="quiz-group"><p class="quiz-glabel">'+B('الوقت','Time')+'</p>'
+    +'<div class="quiz-seg">'+tm+'</div></div>'
+    +'<p class="quiz-avail" role="status">'+B(
+        'المتاح دلوقتي: <b>'+avail+'</b> سؤال من غير تكرار ('+quiz.sources.length+' من '+SOURCES.length+' مصادر × مستوى '+lvName.ar+')',
+        'Available now: <b>'+avail+'</b> questions with no repeats ('+quiz.sources.length+' of '+SOURCES.length+' sources × '+lvName.en+' level)')
+    +'</p>'
+    +(warn?'<p class="quiz-warn on" role="alert">'+warn+'</p>':'')
+    +'<div class="quiz-actions"><button type="button" class="quiz-btn" id="quiz-start"'+(avail===0?' disabled':'')+'>'
+    +B(avail>0&&eff<quiz.count?'ابدأ الاختبار ('+eff+' سؤال)':'ابدأ الاختبار',
+       avail>0&&eff<quiz.count?'Start the quiz ('+eff+' questions)':'Start the quiz')+'</button>'
+    +'<span class="quiz-total">'+(per
+        ?B('الوقت الكلي: <b>'+fmt(per*eff)+'</b> ('+per+' ثانية للسؤال)',
+           'Total time: <b>'+fmt(per*eff)+'</b> ('+per+' seconds per question)')
+        :B('من غير تايمر، خد وقتك','No timer, take your time'))+'</span></div>'
+    +'<p class="quiz-note">'+B(
+      'البنك كله 1268 سؤال، والاختبار بيتسحب عشوائي من المصادر والمستوى اللي اخترتهم ومن غير تكرار في نفس الاختبار. ممكن يطلع سؤال مقالي: اكتب إجابتك وقارنها بالإجابة النموذجية وقيّم نفسك في المراجعة. وفيه أسئلة ورقتها الأصلية من غير مفتاح إجابة: دي بتتعلّم اختيارك بس ومش بتتحسب في النتيجة.',
+      'The whole bank has 1,268 questions; the quiz is drawn at random from the sources and level you picked, with no repeats in one quiz. Essay questions may appear: write your answer, compare it with the model answer, and mark yourself in the review. Questions whose original paper has no answer key only record your pick and do not count in the score.')
+    +'</p>';
+  box.querySelectorAll('[data-qpreset]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var pr=SOURCE_PRESETS.filter(function(x){return x.id===b.getAttribute('data-qpreset')})[0];
+      if(pr)quiz.sources=pr.srcs.slice();
+      renderSetup();
+    });
+  });
+  box.querySelectorAll('[data-qsrc]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var id=b.getAttribute('data-qsrc');
+      var i=quiz.sources.indexOf(id);
+      if(i>=0)quiz.sources.splice(i,1);else quiz.sources.push(id);
+      renderSetup();
+    });
+  });
+  box.querySelectorAll('[data-qlevel]').forEach(function(b){
+    b.addEventListener('click',function(){quiz.level=b.getAttribute('data-qlevel');renderSetup()});
+  });
+  box.querySelectorAll('[data-qcount]').forEach(function(b){
+    b.addEventListener('click',function(){quiz.count=parseInt(b.getAttribute('data-qcount'),10);renderSetup()});
+  });
+  box.querySelectorAll('[data-qtime]').forEach(function(b){
+    b.addEventListener('click',function(){quiz.timeMode=b.getAttribute('data-qtime');renderSetup()});
+  });
+  box.querySelector('#quiz-start').addEventListener('click',function(){startQuiz()});
+}
+function drawQuestions(){
+  var pool=poolFor(quiz.level,quiz.sources);
+  shuffle(pool);
+  var seen={},out=[];
+  for(var i=0;i<pool.length&&out.length<quiz.count;i++){
+    if(seen[pool[i].textKey])continue;
+    seen[pool[i].textKey]=1;out.push(pool[i]);
+  }
+  return out;
+}
+function questionCard(q,i,mode){
+  var wrap=document.createElement('div');
+  wrap.className='quiz-q';wrap.id='quiz-'+mode+'-'+i;
+  var head=document.createElement('div');head.className='q-head';
+  var lv=levelOf(quiz.level);
+  head.innerHTML='<span class="q-num">'+B('سؤال '+(i+1)+' من '+quiz.items.length,
+      'Question '+(i+1)+' of '+quiz.items.length)+'</span>'
+    +'<span class="q-src">'+B(esc(q.item.s),esc((typeof LANG_EN!=='undefined'&&LANG_EN[q.item.s])||q.item.s))+' · '
+    +B(esc(CH_TITLES[q.idea.ch]||q.idea.ch),esc((typeof LANG_EN!=='undefined'&&LANG_EN[CH_TITLES[q.idea.ch]])||CH_TITLES[q.idea.ch]||q.idea.ch))
+    +' · '+B(esc(q.idea.titleAr),esc(q.idea.titleEn))+'</span>';
+  wrap.appendChild(head);
+  var qw=document.createElement('div');qw.className='qwrap';
+  qw.innerHTML=window.SM(q.item.h);
+  wrap.appendChild(qw);
+  return wrap;
+}
+function answeredCount(){
+  var n=0;
+  quiz.items.forEach(function(q){
+    if(q.type==='essay'){if((quiz.essay[q.qid]||'').trim())n++}
+    else if(quiz.picks[q.qid])n++;
+  });
+  return n;
+}
+function updateExamBar(){
+  var done=answeredCount(),total=quiz.items.length;
+  document.getElementById('quiz-prog-txt').innerHTML=
+    B('أجبت <b>'+done+'</b> من <b>'+total+'</b>','Answered <b>'+done+'</b> of <b>'+total+'</b>');
+  document.getElementById('quiz-fill').style.width=(total?done/total*100:0)+'%';
+  var nav=document.getElementById('quiz-nav');
+  Array.prototype.forEach.call(nav.children,function(chip,i){
+    var q=quiz.items[i];
+    var doneQ=q.type==='essay'?!!(quiz.essay[q.qid]||'').trim():!!quiz.picks[q.qid];
+    chip.classList.toggle('done',doneQ);
+  });
+}
+function tickTimer(){
+  var left=Math.ceil((quiz.endAt-Date.now())/1000);
+  var el=document.getElementById('quiz-timer');
+  el.textContent=fmt(left);
+  el.classList.toggle('low',left<=60);
+  if(left<=0)finishQuiz('timeout');
+}
+function startQuiz(sameItems){
+  if(!sameItems&&availableCount()===0){renderSetup();return}
+  quiz.items=sameItems||drawQuestions();
+  if(!quiz.items.length){renderSetup();return}
+  quiz.picks={};quiz.essay={};quiz.self={};quiz.confirming=false;
+  quiz.running=true;quiz.startedAt=Date.now();
+  var per=perQuestionSec();
+  quiz.totalSec=per*quiz.items.length;
+  quiz.endAt=Date.now()+quiz.totalSec*1000;
+  var __qquiz_setup=document.getElementById('quiz-setup');if(__qquiz_setup)__qquiz_setup.hidden=true;
+  var __qquiz_results=document.getElementById('quiz-results');if(__qquiz_results)__qquiz_results.hidden=true;
+  var __qquiz_exam=document.getElementById('quiz-exam');if(__qquiz_exam)__qquiz_exam.hidden=false;
+  var __qquiz_confirm=document.getElementById('quiz-confirm');if(__qquiz_confirm)__qquiz_confirm.className='quiz-confirm';
+  document.getElementById('quiz-confirm').innerHTML='';
+  var list=document.getElementById('quiz-list');list.innerHTML='';
+  quiz.items.forEach(function(q,i){
+    var card=questionCard(q,i,'exam');
+    var box=card.querySelector('.ansbox');if(box)box.remove();
+    if(q.type==='essay'){
+      var ta=document.createElement('textarea');
+      ta.className='quiz-essay';ta.setAttribute('data-qid',q.qid);
+      ta.placeholder='اكتب إجابتك هنا أو على الورقة… / Write your answer here or on paper…';
+      ta.addEventListener('input',function(){
+        quiz.essay[q.qid]=ta.value;updateExamBar();
+      });
+      card.appendChild(ta);
+    }
+    list.appendChild(card);
+  });
+  var nav=document.getElementById('quiz-nav');nav.innerHTML='';
+  quiz.items.forEach(function(q,i){
+    var chip=document.createElement('button');
+    chip.type='button';chip.textContent=i+1;
+    chip.setAttribute('aria-label','Question '+(i+1));
+    chip.addEventListener('click',function(){
+      document.getElementById('quiz-exam-'+i).scrollIntoView({behavior:'smooth',block:'start'});
+    });
+    nav.appendChild(chip);
+  });
+  var timerEl=document.getElementById('quiz-timer');
+  if(quiz.timerId)clearInterval(quiz.timerId);
+  if(per){
+    timerEl.textContent=fmt(quiz.totalSec);
+    timerEl.classList.remove('low');
+    quiz.timerId=setInterval(tickTimer,250);
+  }else{
+    timerEl.textContent='∞';timerEl.classList.remove('low');quiz.timerId=null;
+  }
+  updateExamBar();
+  window.scrollTo(0,0);
+}
+/* picks during the exam: record only, never reveal correctness */
+function examPick(opt){
+  var qEl=opt.closest('.q[data-qid]');if(!qEl)return;
+  var qid=qEl.getAttribute('data-qid');
+  var ol=opt.querySelector('.ol');
+  var picked=ol?ol.textContent.trim():'';
+  quiz.picks[qid]=picked;
+  qEl.querySelectorAll('.opt').forEach(function(o){
+    o.classList.toggle('picked',o===opt);
+    o.setAttribute('aria-pressed',o===opt?'true':'false');
+  });
+  var entry=quiz.items.filter(function(q){return q.qid===qid})[0];
+  markAttempted(qid,entry&&entry.type==='key'?picked===entry.answer:null);
+  updateExamBar();
+}
+document.addEventListener('click',function(e){
+  if(!quiz.running)return;
+  var opt=e.target.closest?e.target.closest('#quiz-list .q[data-qid] .opt'):null;
+  if(!opt)return;
+  e.preventDefault();e.stopPropagation();
+  examPick(opt);
+},true);
+document.addEventListener('keydown',function(e){
+  if(!quiz.running||(e.key!=='Enter'&&e.key!==' '))return;
+  var opt=e.target.closest?e.target.closest('#quiz-list .q[data-qid] .opt'):null;
+  if(!opt)return;
+  e.preventDefault();e.stopPropagation();
+  examPick(opt);
+},true);
+function finishQuiz(reason){
+  if(!quiz.running)return;
+  quiz.running=false;
+  if(quiz.timerId){clearInterval(quiz.timerId);quiz.timerId=null}
+  var usedSec=quiz.totalSec?Math.min(quiz.totalSec,Math.round((Date.now()-quiz.startedAt)/1000))
+    :Math.round((Date.now()-quiz.startedAt)/1000);
+  var __qquiz_exam=document.getElementById('quiz-exam');if(__qquiz_exam)__qquiz_exam.hidden=true;
+  var __qquiz_results=document.getElementById('quiz-results');if(__qquiz_results)__qquiz_results.hidden=false;
+  var __qquiz_timeout=document.getElementById('quiz-timeout');if(__qquiz_timeout)__qquiz_timeout.className='quiz-timeout'+(reason==='timeout'?' on':'');
+  renderResults(usedSec);
+  renderReview();
+  if((location.hash||'').replace(/^#\//,'')==='quiz')window.scrollTo(0,0);
+}
+function stats(){
+  var s={key:0,right:0,wrong:0,skip:0,essay:0,nokey:0,nokeyPicked:0};
+  quiz.items.forEach(function(q){
+    if(q.type==='key'){
+      s.key++;
+      if(!quiz.picks[q.qid])s.skip++;
+      else if(quiz.picks[q.qid]===q.answer)s.right++;
+      else s.wrong++;
+    }else if(q.type==='essay')s.essay++;
+    else{s.nokey++;if(quiz.picks[q.qid])s.nokeyPicked++}
+  });
+  return s;
+}
+function renderResults(usedSec){
+  var s=stats();
+  var pct=s.key?Math.round(s.right/s.key*100):0;
+  var lv=levelOf(quiz.level);
+  var essayMarked=Object.keys(quiz.self).length;
+  var essayRight=Object.keys(quiz.self).filter(function(k){return quiz.self[k]==='ok'}).length;
+  var chips=[
+    B('صح: <b>'+s.right+'</b>','Correct: <b>'+s.right+'</b>'),
+    B('غلط: <b>'+s.wrong+'</b>','Wrong: <b>'+s.wrong+'</b>'),
+    B('من غير إجابة: <b>'+s.skip+'</b>','Unanswered: <b>'+s.skip+'</b>')
+  ];
+  if(s.essay)chips.push(B('مقالي: <b>'+s.essay+'</b>'+(essayMarked?' (قيّمت نفسك في '+essayRight+' من '+essayMarked+')':''),
+    'Essay: <b>'+s.essay+'</b>'+(essayMarked?' (self-marked '+essayRight+' of '+essayMarked+')':'')));
+  if(s.nokey)chips.push(B('من غير مفتاح إجابة: <b>'+s.nokey+'</b> (مش في النتيجة)',
+    'No answer key: <b>'+s.nokey+'</b> (not scored)'));
+  chips.push(B('المستوى: <b>'+lv.ar+'</b>','Level: <b>'+lv.en+'</b>'));
+  chips.push(B('المصادر: <b>'+esc(sourcesSummaryAr())+'</b>','Sources: <b>'+esc(sourcesSummaryEn())+'</b>'));
+  chips.push(B('الوقت المستعمل: <b>'+fmt(usedSec)+'</b>','Time used: <b>'+fmt(usedSec)+'</b>'));
+  document.getElementById('quiz-score').innerHTML=
+    '<div class="quiz-score-top"><div class="quiz-pct">'+pct+'%</div><div>'
+    +'<div class="quiz-score-main">'+B(s.right+' صح من '+s.key+' سؤال اختياري بمفتاح إجابة',
+        s.right+' correct of '+s.key+' keyed multiple-choice questions')+'</div>'
+    +'<div class="quiz-score-sub">'+B(
+        'راجع كل سؤال تحت، والغلط واللي سيبته اتسجل في صفحة أخطائي عشان تعيده.',
+        'Review every question below; wrong and skipped ones were saved to My mistakes to redo.')+'</div>'
+    +'</div></div>'
+    +'<div class="quiz-chips">'+chips.map(function(c){return '<span class="quiz-chip">'+c+'</span>'}).join('')+'</div>'
+    +'<div class="quiz-actions">'
+    +'<button type="button" class="quiz-btn" id="quiz-again">'+B('اختبار جديد بنفس الإعدادات','New quiz, same settings')+'</button>'
+    +'<button type="button" class="quiz-btn alt" id="quiz-retry">'+B('إعادة نفس الأسئلة','Retry the same questions')+'</button>'
+    +'<button type="button" class="quiz-btn alt" id="quiz-mistakes">'+B('راجع أخطائي','Review my mistakes')+'</button>'
+    +'<button type="button" class="quiz-btn ghost" id="quiz-change">'+B('غيّر المصادر أو المستوى أو العدد','Change sources, level or count')+'</button>'
+    +'</div>';
+  document.getElementById('quiz-again').addEventListener('click',function(){startQuiz()});
+  document.getElementById('quiz-retry').addEventListener('click',function(){startQuiz(quiz.items.slice())});
+  document.getElementById('quiz-mistakes').addEventListener('click',function(){if(window.go)go('mistakes')});
+  document.getElementById('quiz-change').addEventListener('click',function(){
+    var __qquiz_results=document.getElementById('quiz-results');if(__qquiz_results)__qquiz_results.hidden=true;
+    var __qquiz_setup=document.getElementById('quiz-setup');if(__qquiz_setup)__qquiz_setup.hidden=false;
+    renderSetup();window.scrollTo(0,0);
+  });
+  quiz._usedSec=usedSec;
+}
+function badgeFor(q){
+  if(q.type==='key'){
+    if(!quiz.picks[q.qid])return '<span class="quiz-badge skip">'+B('من غير إجابة','Unanswered')+'</span>';
+    return quiz.picks[q.qid]===q.answer
+      ?'<span class="quiz-badge ok">'+B('صح','Correct')+'</span>'
+      :'<span class="quiz-badge bad">'+B('غلط','Wrong')+'</span>';
+  }
+  if(q.type==='essay')return '<span class="quiz-badge">'+B('مقالي — قيّم نفسك','Essay — mark yourself')+'</span>';
+  return '<span class="quiz-badge">'+B('من غير مفتاح إجابة','No answer key')+'</span>';
+}
+function renderReview(){
+  var box=document.getElementById('quiz-review');box.innerHTML='';
+  quiz.items.forEach(function(q,i){
+    var card=questionCard(q,i,'review');
+    var head=card.querySelector('.q-head');
+    var badge=document.createElement('span');
+    badge.innerHTML=badgeFor(q);
+    head.appendChild(badge);
+    if(q.type==='essay'){
+      var mine=(quiz.essay[q.qid]||'').trim();
+      var your=document.createElement('div');your.className='quiz-your';
+      your.innerHTML='<b>'+B('إجابتك:','Your answer:')+'</b> '
+        +(mine?esc(mine):B('مكتبتش إجابة هنا — قارن اللي كتبته على الورقة بالإجابة النموذجية تحت.',
+                            'You wrote nothing here — compare your paper answer with the model answer below.'));
+      card.appendChild(your);
+      var ansBox=card.querySelector('.ansbox');if(ansBox)ansBox.open=true;
+      var self=document.createElement('div');self.className='quiz-self';
+      self.innerHTML=B('قيّم نفسك:','Mark yourself:')
+        +'<button type="button" data-self="ok">'+B('حسبتها صح','I got it right')+'</button>'
+        +'<button type="button" data-self="bad">'+B('حسبتها غلط','I got it wrong')+'</button>';
+      self.querySelectorAll('[data-self]').forEach(function(b){
+        b.addEventListener('click',function(){
+          quiz.self[q.qid]=b.getAttribute('data-self');
+          self.querySelectorAll('[data-self]').forEach(function(x){
+            x.className=x===b?(quiz.self[q.qid]==='ok'?'on-ok':'on-bad'):'';
+          });
+          renderResults(quiz._usedSec||0);
+        });
+      });
+      card.appendChild(self);
+    }
+    var link=document.createElement('button');
+    link.type='button';link.className='quiz-review-link';
+    link.innerHTML=B('راجع الفكرة في المحاضرة ←','Review this idea in the lecture →');
+    link.addEventListener('click',function(){
+      if(window.go)go(q.idea.ch);
+      setTimeout(function(){setCurrent(q.idea.ch,q.idea.idx);openIdea(q.idea)},90);
+    });
+    card.appendChild(link);
+    box.appendChild(card);
+    /* grade through the site's own handlers so أخطائي collects misses */
+    if(q.type!=='essay'){
+      var opts=Array.prototype.slice.call(card.querySelectorAll('.q[data-qid] .opt'));
+      var letterOf=function(o){var ol=o.querySelector('.ol');return ol?ol.textContent.trim():''};
+      var picked=quiz.picks[q.qid];
+      if(picked){
+        var target=opts.filter(function(o){return letterOf(o)===picked})[0];
+        if(target)target.click();
+      }else if(q.type==='key'){
+        var wrongOpt=opts.filter(function(o){return letterOf(o)!==q.answer})[0];
+        if(wrongOpt){
+          wrongOpt.click(); /* registers the miss in أخطائي with a clean clone */
+          wrongOpt.classList.remove('picked','is-wrong');
+          wrongOpt.setAttribute('aria-pressed','false');
+          var fb=card.querySelector('.q-feedback');
+          if(fb){
+            fb.className='q-feedback on bad';
+            fb.innerHTML=B('سيبته من غير إجابة — الإجابة الصح هي '+q.answer+' (متعلم عليها بالأخضر)، وشرحها تحت.',
+              'You left this unanswered — the correct answer is '+q.answer+' (marked in green), explained below.');
+          }
+        }
+      }else{
+        var b2=card.querySelector('.ansbox');if(b2)b2.open=true;
+      }
+    }
+  });
+}
+function bindExamButtons(){
+  var finish=document.getElementById('quiz-finish');
+  var cancel=document.getElementById('quiz-cancel');
+  if(!finish||finish.dataset.bound)return;
+  finish.dataset.bound='1';
+  finish.addEventListener('click',function(){
+    var left=quiz.items.length-answeredCount();
+    if(left>0&&!quiz.confirming){
+      quiz.confirming=true;
+      var c=document.getElementById('quiz-confirm');
+      c.className='quiz-confirm on';
+      c.innerHTML=B('لسه في '+left+' سؤال من غير إجابة. تسلّم برضه؟',
+                    left+' questions are still unanswered. Hand in anyway?')
+        +'<button type="button" class="quiz-btn" id="quiz-confirm-yes">'+B('سلّم','Hand in')+'</button>'
+        +'<button type="button" class="quiz-btn ghost" id="quiz-confirm-no">'+B('كمّل حل','Keep going')+'</button>';
+      document.getElementById('quiz-confirm-yes').addEventListener('click',function(){finishQuiz('manual')});
+      document.getElementById('quiz-confirm-no').addEventListener('click',function(){
+        quiz.confirming=false;c.className='quiz-confirm';c.innerHTML='';
+      });
+      return;
+    }
+    finishQuiz('manual');
+  });
+  cancel.addEventListener('click',function(){
+    quiz.running=false;quiz.confirming=false;
+    if(quiz.timerId){clearInterval(quiz.timerId);quiz.timerId=null}
+    var __qquiz_exam=document.getElementById('quiz-exam');if(__qquiz_exam)__qquiz_exam.hidden=true;
+    var __qquiz_setup=document.getElementById('quiz-setup');if(__qquiz_setup)__qquiz_setup.hidden=false;
+    renderSetup();window.scrollTo(0,0);
+  });
+}
+window.__quizSetup=function(){QINDEX=null;window.__QDATA_DIRTY=0;IDEAS.length=0;for(var k in IDEA_BY_KEY)delete IDEA_BY_KEY[k];buildIdeas();buildTrackers();renderSetup();};window.__buildTrackers=buildTrackers;window.__quizRender=function(){try{renderSetup();}catch(e){}};window.__bindIdeaHeads=function(ch){var page=document.getElementById("page-"+ch);if(!page)return;var hs=page.querySelectorAll(".idea-head[data-idea]");for(var j=0;j<hs.length;j++){var kk=hs[j].getAttribute("data-idea");for(var i=0;i<IDEAS.length;i++){if(IDEAS[i].key===kk){IDEAS[i].head=hs[j];break;}}}};buildIdeas();
+buildTrackers();
+renderSetup();
+bindExamButtons();
+})();
+
+;
+
+(function(){
+  var store=new WeakMap();
+  function swap(){
+    var en=window.document.documentElement.getAttribute('data-lang')==='en';
+    var els=window.document.querySelectorAll('[data-en]');
+    for(var i=0;i<els.length;i++){
+      var el=els[i];
+      if(en){ if(!store.has(el)) store.set(el, el.innerHTML); el.innerHTML=el.getAttribute('data-en'); }
+      else if(store.has(el)){ el.innerHTML=store.get(el); }
+    }
+  }
+  window.document.querySelectorAll('.tg[data-lang]').forEach(function(b){b.addEventListener('click',function(){setTimeout(swap,0);});});
+  if(window.document.documentElement.getAttribute('data-lang')==='en') swap();
+  window.__ch03swap=swap; window.__swapDataEn=swap;
+})();
+
+;
+
+(function(){
+  var D=window.document;
+  var busy=false,costs=[],queue=[],obs=null;
+  function lang(){ try{ return window.document.documentElement.getAttribute('data-lang'); }catch(e){ return null; } }
+  function paintEl(el){
+    if(!el||!el.isConnected) return;
+    var w=D.createTreeWalker(el,NodeFilter.SHOW_TEXT), n;
+    while(n=w.nextNode()){ try{ if(window.__paintOne) window.__paintOne(n,true); }catch(e){ window.__repaintErrs=(window.__repaintErrs||0)+1; } }
+  }
+  /* synchronous paint of the named nodes: proportional to what changed, never the whole page */
+  function flush(){
+    if(busy) return;
+    busy=true;
+    var t0=performance.now(), els=queue.slice(0,200); queue.length=0;
+    for(var i=0;i<els.length;i++) paintEl(els[i]);
+    var t1=performance.now(); costs.push(t1-t0);
+    window.__batchMs=costs.slice(-50).reduce(function(a,b){return a+b;},0)/Math.min(costs.length,50);
+    window.__batchLast=t1-t0;
+    try{ if(typeof window.__applyUnits==='function') window.__applyUnits(); }catch(e){ window.__unitsFails=(window.__unitsFails||0)+1; }
+    try{ if(window.__labPairs) window.__labPairs(); }catch(e){}
+    try{ if(window.__fixEnSpans) window.__fixEnSpans(); }catch(e){}
+    window.__repaints=(window.__repaints||0)+1;
+    busy=false;
+  }
+  function activePage(){ return D.querySelector('section.page.on')||D.querySelector('.page.on')||D.body; }
+  function push(n){ if(n&&queue.length<200&&queue.indexOf(n)<0) queue.push(n); }
+  function attach(){
+    if(obs) obs.disconnect();
+    var root=activePage(); if(!root) return;
+    window.__obsRoot=root.id||root.className||'body';
+    obs=new MutationObserver(function(muts){
+      if(lang()!=='en') return;
+      if(busy) return;                       /* re-entrancy: ignore what our own paint writes */
+      busy=true;
+      var t0=performance.now(), tops=[];
+      try{
+        for(var i=0;i<muts.length;i++){
+          var m=muts[i];
+          if(m.type==='characterData'){
+            var tn=m.target;
+            if(tn&&tn.nodeType===3){ try{ window.__paintOne(tn,true); window.__charPaints=(window.__charPaints||0)+1; }catch(e){ window.__repaintErrs=(window.__repaintErrs||0)+1; } }
+            continue;
+          }
+          var ns=m.addedNodes; if(!ns||!ns.length) continue;
+          for(var j=0;j<ns.length;j++){
+            var n=ns[j];
+            if(n.nodeType===1) tops.push(n);
+            else if(n.nodeType===3&&n.parentElement) tops.push(n.parentElement);
+          }
+        }
+        /* one paint per added subtree: drop any node already inside another node of this batch */
+        var roots=[];
+        for(var k=0;k<tops.length;k++){
+          var a=tops[k], inside=false;
+          for(var q=0;q<tops.length;q++){ if(q!==k&&tops[q]!==a&&tops[q].contains&&tops[q].contains(a)){ inside=true; break; } }
+          if(!inside&&roots.indexOf(a)<0) roots.push(a);
+        }
+        for(var r=0;r<roots.length;r++) paintEl(roots[r]);
+        try{ if(roots.length&&typeof window.__applyUnits==='function') window.__applyUnits(); }catch(e){ window.__unitsFails=(window.__unitsFails||0)+1; }
+        try{ if(roots.length&&window.__labPairs){ for(var z=0;z<roots.length;z++) window.__labPairs(roots[z]); } }catch(e){}
+        window.__obsBatches=(window.__obsBatches||0)+1;
+        window.__obsLastMs=performance.now()-t0;
+      } finally {
+        try{ obs.takeRecords(); }catch(e){}   /* discard the mutations our own paint produced */
+        busy=false;
+      }
+    });
+    obs.observe(D.body,{childList:true,characterData:true,subtree:true});
+  }
+  window.addEventListener('hashchange',function(){ setTimeout(attach,200); });
+  D.addEventListener('click',function(){ if(lang()==='en'){ push(activePage()); flush(); } },true);
+  D.addEventListener('input',function(){ if(lang()==='en'){ push(activePage()); flush(); } },true);
+  setTimeout(attach,600);
+})();
+
+;
+
+/* lang_layer: only what the carrier does not already define. No duplicate paintLang/langSkip/applyLang/go/route. */
+/* ---- repaint when a view or section is switched, so newly shown static text gets translated ---- */
+document.addEventListener('click', function(e){
+  var t = e.target && e.target.closest ? e.target.closest('[data-view],[data-sec],.sec-btn') : null;
+  if(!t) return;
+  [60,300,800].forEach(function(d){ setTimeout(function(){ try{ if(window.__lang==='en' && typeof paintLang==='function') paintLang(true); }catch(e){ window.__viewRepaintFails=(window.__viewRepaintFails||0)+1; } }, d); });
+}, true);
+
+/* ---- renderer re-run hook: runs AFTER applyLang has flipped the language ---- */
+(function(){
+  var orig = window.applyLang;
+  if (typeof orig !== 'function') return;
+  window.__rerenders = window.__rerenders || [];
+  window.__lang = document.documentElement.getAttribute('data-lang') || 'ar';
+  window.applyLang = function(l){
+    orig.apply(window, arguments);
+    window.__lang = l;
+    var list = window.__rerenders || [];
+    for (var i=0;i<list.length;i++){
+      try { list[i](l); }
+      catch(e){ window.__rerenderFails = (window.__rerenderFails||0) + 1; }
+    }
+  };
+})();
+
+/* ch-08's own bilingual pass kept its global name; it now runs through the one toggle hook instead of owning applyLang. */
+(function(){
+  window.__rerenders = window.__rerenders || [];
+  if (typeof window.__ch08BiApply === 'function') window.__rerenders.push(function(){ try{ window.__ch08BiApply(); }catch(e){ window.__ch08Err=(window.__ch08Err||0)+1; } });
+})();
+
+/* the one writer of document.title, and the toggle entry for re-rendered buttons */
+(function(){
+  var T={ar:'البرمجة الهيكلية · Structured Programming | Seniors Technology', en:'Structured Programming | Seniors Technology'};
+  function setTitle(l){ try{ document.title = (l==='en')?T.en:T.ar; }catch(e){} }
+  var orig=window.applyLang;
+  if(typeof orig==='function'){
+    function fixPairs(l){ var en=(l==='en');
+      Array.prototype.forEach.call(document.querySelectorAll('.bi-ar'),function(x){ x.style.display = x.dataset.keepDisplay?'contents':(en?'none':''); });
+      Array.prototype.forEach.call(document.querySelectorAll('.bi-en'),function(x){ x.style.display = en?'':'none'; });
+    }
+    window.applyLang=function(l){ orig.apply(window,arguments); /* r68: fixPairs dropped - visibility is CSS */
+      /* r68: the immediate second full paint is gone; the single deferred pass below covers re-renderer output */
+      setTitle(l);
+      setTimeout(function(){ try{ var l=document.documentElement.getAttribute('data-lang')||'ar';
+        if(typeof window.paintLang==='function'){ var pg=document.querySelector('.page.on')||undefined; window.paintLang(l==='en',pg);
+          var id=pg&&pg.id?pg.id.replace('page-',''):null; if(id){ window.__PGL=window.__PGL||{}; window.__PGL[id]=l; } } }catch(e){} },120); /* r68/r77: one deferred pass, follows the current language both ways */
+    };
+    setTitle(document.documentElement.getAttribute('data-lang')||'ar');
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('.tg[data-lang]'):null;
+    if(!b) return;
+    var l=b.dataset.lang;
+    /* r77: the toggle paints only the shown page, so every other page is now stale */
+    try{ window.__PGL={}; }catch(e){}
+    if(typeof window.applyLang==='function') window.applyLang(l);
+    /* r68: applyLang already paints, fixPairs is CSS now, and three more full-document passes
+       at 80/300/700 ms are gone. The one deferred, page-scoped pass lives in the wrapper above. */
+    setTitle(l);
+  },true);
+})();
+
+/* a page built while hidden was never seen by the observer: paint it once when it is activated */
+(function(){
+  var orig = window.route;
+  if (typeof orig !== 'function') return;
+  window.route = function(){
+    orig.apply(window, arguments);
+    try{
+      var pg = document.querySelector('section.page.on') || document.querySelector('.page.on');
+      var en = document.documentElement.getAttribute('data-lang') === 'en';
+      /* r68: route() itself already paints the shown page; the six deferred passes at
+         80/300/700/1200/2000/3000 ms are replaced by one at 120 ms, still page-scoped. */
+      setTimeout(function(){ try{
+        var now=document.documentElement.getAttribute('data-lang');
+        var cur=document.querySelector('section.page.on')||document.querySelector('.page.on');
+        if(cur && typeof window.paintLang==='function') window.paintLang(now==='en', cur);
+      }catch(err){} }, 120);
+      window.__activationPaints = (window.__activationPaints||0) + 1;
+    }catch(e){ window.__activationPaintFails=(window.__activationPaintFails||0)+1; }
+  };
+})();
+
+/* interaction paint: every lab write a student causes comes from a click */
+(function(){
+  var t=null;
+  document.addEventListener('click',function(){
+    if(t) clearTimeout(t);
+    t=setTimeout(function(){
+      try{
+        var cur=document.querySelector('section.page.on')||document.querySelector('.page.on');
+        var en=document.documentElement.getAttribute('data-lang')==='en';
+        if(cur&&typeof window.paintLang==='function'){ window.paintLang(en,cur); window.__clickPaints=(window.__clickPaints||0)+1; }
+      }catch(e){ window.__clickPaintFails=(window.__clickPaintFails||0)+1; }
+    },150);
+  },true);
+})();
+
+/* labs write their captions after initLab returns: paint once when a lab initialises */
+(function(){
+  var orig = window.initLab;
+  if (typeof orig !== 'function') return;
+  window.initLab = function(){
+    var r = orig.apply(window, arguments);
+    try{
+      var cur = document.querySelector('section.page.on') || document.querySelector('.page.on');
+      var en = document.documentElement.getAttribute('data-lang') === 'en';
+      if (cur && en && typeof window.paintLang === 'function'){ window.paintLang(true, cur); window.__labPaints=(window.__labPaints||0)+1; }
+    }catch(e){ window.__labPaintFails=(window.__labPaintFails||0)+1; }
+    return r;
+  };
+})();
+
+/* the router's own hashchange listener holds the original route(), so wrapping window.route
+   does not run after a lab has initialised. Register our own listener: it fires after theirs. */
+(function(){
+  function paintNow(){
+    try{
+      var cur=document.querySelector('section.page.on')||document.querySelector('.page.on');
+      var en=document.documentElement.getAttribute('data-lang')==='en';
+      var _id=cur?cur.id.replace('page-',''):null;
+      var _pgl=window.__PGL||{};
+      if(cur&&typeof window.paintLang==='function'&&_pgl[_id]!==(en?'en':'ar')){ window.paintLang(en,cur); window.__routePaints=(window.__routePaints||0)+1; }
+    }catch(e){ window.__routePaintFails=(window.__routePaintFails||0)+1; }
+  }
+  window.addEventListener('hashchange',paintNow);
+})();
+
+/* every paint also swaps the [data-en] elements, which carry their English in an attribute */
+(function(){
+  if (typeof window.paintLang !== 'function' || window.__paintLangWrapped) return;
+  var _pl = window.paintLang;
+  window.__paintLangWrapped = true;
+  window.paintLang = function(en, root){
+    var r = _pl.apply(window, arguments);
+    try{ if (typeof window.__swapDataEn === 'function') window.__swapDataEn(); }catch(e){ window.__swapFails=(window.__swapFails||0)+1; }
+    try{ if (typeof window.__applyUnits === 'function') window.__applyUnits(); }catch(e){ window.__unitsFails=(window.__unitsFails||0)+1; }
+    return r;
+  };
+})();
+
+/* language ternary used by renderers that build HTML strings */
+window.__TT=function(ar,en){ return (document.documentElement.getAttribute('data-lang')==='en')?en:ar; };
+/* pair builder, not the language ternary: nx-part renderers call __T(ar,en) expecting a string */
+window.__TP=function(ar,en){ return '<span class="ar">'+ar+'</span><span class="en">'+en+'</span>'; };
+window.__T=window.__TT;
+
+/* element-level English pairs installed from <script id="units-en">: the Arabic half keeps the
+   element's exact current inner HTML, so the AR page stays byte-identical */
+window.__applyUnits=function(){
+  var blob=document.getElementById('units-en'); if(!blob) return 0;
+  if(!window.__unitsMap){ try{ window.__unitsMap=JSON.parse(blob.textContent||'{}'); }catch(e){ window.__unitsMap={}; } }
+  var M=window.__unitsMap; if(!M||!Object.keys(M).length) return 0;
+  var root=document.querySelector('section.page.on')||document.querySelector('.page.on')||document.body;
+  var nodes=root.querySelectorAll('p,li,h3,h4,h5,td,th,button,span,small,strong,em,label,figcaption,summary');
+  var done=0;
+  for(var i=0;i<nodes.length;i++){
+    var n=nodes[i];
+    if(n.getAttribute('data-unit-paired')) continue;
+    if(n.querySelector('.ar,.en,.bi-ar,.bi-en')) continue;
+    if(n.closest && n.closest('.ar,.en,.bi-ar,.bi-en')) continue;
+    if(!/[\u0600-\u06FF]/.test(n.textContent)) continue;
+    var h=n.outerHTML.replace(/\s+/g,' ').trim();
+    var en=M[h];
+    if(!en){
+      /* no element-level entry: fall back to the text dictionaries, which cover most panel prose */
+      var tx=n.textContent.replace(/\s+/g,' ').trim();
+      if(tx && typeof window.__ENOF==='function'){ var e2=window.__ENOF(tx); if(e2 && e2!==tx) en=e2; }
+    }
+    if(!en) continue;
+    var inner=n.innerHTML;
+    if(en && typeof en==='object' && en.ar!=null){ inner=en.ar; en=en.en||en.ar; }
+    n.innerHTML='<span class="ar">'+inner+'</span><span class="en">'+window.SM(en)+'</span>';
+    n.setAttribute('data-unit-paired','1'); done++;
+  }
+  if(done) window.__unitPairs=(window.__unitPairs||0)+done;
+  try{ if(window.__labPairs) window.__labPairs(root); }catch(e){}
+  try{ if(window.__fixEnSpans) window.__fixEnSpans(root); }catch(e){}
+  return done;
+};
+
+/* one lookup across every dictionary the file carries: LANG_EN, then any page's *-txt blob */
+window.__ENOF=function(x){
+  try{ if(window.LANG_EN&&window.LANG_EN[x]) return window.LANG_EN[x]; }catch(e){}
+  try{
+    /* r79: this runs once per text node; the document query was repeated for every node */
+    /* r80: the cache self-heals - if the list is empty or its first blob is no longer in the
+       document, rebuild it. An O(1) check per call, and it cannot go stale silently. */
+    var bl=window.__ENOFB;
+    if(window.__ENOFV!==window.__DS_DICTVER||!bl||(bl.length&&!bl[0].isConnected)){window.__ENOFV=window.__DS_DICTVER; bl=window.__ENOFB=window.document.querySelectorAll('script[id$="-txt"]'); }
+    for(var i=0;i<bl.length;i++){
+      var b=bl[i];
+      if(!b.__m){ try{ b.__m=JSON.parse(b.textContent||'{}'); }catch(e){ b.__m={}; } }
+      if(b.__m[x]) return b.__m[x];
+    }
+  }catch(e){}
+  return null;
+};
+
+/* pair helpers for renderers that write raw or escaped text: no English key means no pair */
+window.__P=function(x){
+  if(x==null) return '';
+  var en=(typeof window.__ENOF==='function')?window.__ENOF(x):null;
+  if(!en||en===x) return x;
+  return '<span class=ar>'+x+'</span><span class=en>'+en+'</span>';
+};
+window.__PE=function(x){
+  if(x==null) return '';
+  var en=(typeof window.__ENOF==='function')?window.__ENOF(x):null;
+  var E=function(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
+  if(!en||en===x) return E(x);
+  return '<span class=ar>'+E(x)+'</span><span class=en>'+E(en)+'</span>';
+};
+
+/* step note: pair at the write, and never put Arabic in the English half when there is no English */
+window.__stepNote=function(i,n,txt){
+  var E=function(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');};
+  var en=(window.__LABEN&&window.__LABEN[txt])||((typeof window.__ENOF==='function')?window.__ENOF(txt):null);
+  var arp='\u062e\u0637\u0648\u0629 '+i+' \u0645\u0646 '+n+': ';
+  if(!en||en===txt) return E(arp+txt);
+  return '<span class=ar>'+E(arp+txt)+'</span><span class=en>'+E('Step '+i+' of '+n+': '+en)+'</span>';
+};
+
+/* any .en half that ended up holding Arabic is repaired: English from the dictionary, else the
+   Arabic stripped out. Runs after every paint and after every unit pairing. */
+window.__fixEnSpans=function(root){
+  var doc=window.document;
+  var nodes=(root||doc).querySelectorAll('.en');
+  var fixed=0;
+  for(var i=0;i<nodes.length;i++){
+    var e=nodes[i];
+    var t=e.textContent||'';
+    if(!/[\u0600-\u06FF]/.test(t)) continue;
+    var ar='';
+    var prev=e.previousElementSibling;
+    if(prev&&prev.classList&&prev.classList.contains('ar')) ar=(prev.textContent||'').trim();
+    var en=null;
+    if(ar&&typeof window.__ENOF==='function'){ try{ en=window.__ENOF(ar); }catch(err){} }
+    if(en&&en!==ar&&!/[\u0600-\u06FF]/.test(en)){ e.textContent=en; fixed++; continue; }
+    var s2=t.replace(/[\u0600-\u06FF\u064B-\u065F\u0670\u06D6-\u06ED]/g,'').replace(/\s+/g,' ').trim();
+    if(s2&&!/[\u0600-\u06FF]/.test(s2)){ e.textContent=s2; fixed++; }
+  }
+  try{ if(window.__hybFix) window.__hybFix(root); }catch(e){}
+  try{ if(window.__txExact) window.__txExact(root); }catch(e){}
+  if(fixed) window.__enSpanFixes=(window.__enSpanFixes||0)+fixed;
+  return fixed;
+};
+
+/* lab message helper: chosen at the write. Exact map first, then fragment replacement,
+   and only if no Arabic is left over. Never invents English it does not have. */
+window.__LM=function(text){
+  if(text==null) return text;
+  var t=String(text);
+  if(!/[\u0600-\u06FF]/.test(t)) return t;
+  /* Arabic mode must never translate a lab message: the lab engine writes textContent directly,
+     so any English produced here lands in the Arabic page with no pair to switch back. */
+  if((window.document.documentElement.getAttribute('data-lang')||'ar')!=='en') return t;
+  var M=window.__LABEN||{};
+  if(M[t]!=null) return M[t];
+  try{ var isEN=(window.document.documentElement.getAttribute('data-lang')==='en'); var q3=isEN&&window.__MAP3&&window.__MAP3[t]; if(typeof q3==='string'&&q3&&!/[\u0600-\u06FF]/.test(q3)) return q3; }catch(e){}
+  if(typeof window.__ENOF==='function'){ try{ var e=window.__ENOF(t); if(e&&e!==t&&!/[\u0600-\u06FF]/.test(e)) return e; }catch(err){} }
+  var keys=Object.keys(M).sort(function(a,b){return b.length-a.length;});
+  var out=t, hit=false;
+  for(var i=0;i<keys.length;i++){
+    var k=keys[i];
+    if(k&&out.indexOf(k)>=0){ out=out.split(k).join(M[k]); hit=true; }
+  }
+  if(hit&&!/[\u0600-\u06FF]/.test(out)) return out;
+  return t;
+};
+
+/* element-level pairing from the lab map: an element whose inner HTML is exactly a __LABEN key
+   becomes an ar/en pair, so a sentence split by <b> or <code> is translated whole, not per node */
+window.__labPairs=function(root){
+  var M=window.__LABEN; if(!M) return 0;
+  var doc=window.document;
+  var scope=root||doc.querySelector('section.page.on')||doc.body;
+  var nodes=scope.querySelectorAll('p,li,h3,h4,h5,td,th,div,span,small,strong,em,label,figcaption,summary,b,button');
+  var done=0;
+  for(var i=0;i<nodes.length;i++){
+    var n=nodes[i];
+    if(n.getAttribute&&n.getAttribute('data-lab-paired')) continue;
+    if(n.querySelector&&n.querySelector('.ar,.en')) continue;
+    if(n.closest&&n.closest('.ar,.en')) continue;
+    var h=n.innerHTML;
+    if(!h) continue;
+    var en=M[h];
+    if(en==null){
+      /* fallback: the element's text (tags stripped, whitespace collapsed) may be the map key */
+      var tx=(n.textContent||'').replace(/\s+/g,' ').trim();
+      if(tx && M[tx]!=null && !/[<]/.test(M[tx])) en=M[tx];
+    }
+    if(en==null) continue;
+    n.innerHTML='<span class=ar>'+h+'</span><span class=en>'+en+'</span>';
+    n.setAttribute('data-lab-paired','1');
+    done++;
+  }
+  if(done) window.__labPairsCount=(window.__labPairsCount||0)+done;
+  return done;
+};
+
+/* hybrid repair: a sentence whose fragment map applied only partly leaves a mix of English and
+   Arabic in one plain element. Keyed on the exact hybrid text the page renders, and written as
+   the file's own .ar/.en pair so the Arabic half stays byte-identical and visible in Arabic mode. */
+window.__HYB={
+"\u0627\u0644\u0623\u0633\u0645\u0627\u0621":null};
+window.__HYB={
+"data andtop \u0645\u0646 \u0646\u0648\u0639 private":"data and top are private",
+"The Abstract Data Type \u0646\u0648\u0639 \u0628\u064a\u0627\u0646\u0627\u062a \u0645\u062c\u0631\u062f \u0628\u064a\u0639\u0631\u0651\u0641 \u062a\u0644\u0627\u062a \u062d\u0627\u062c\u0627\u062a \u0628\u0633:":"The Abstract Data Type is an abstract data type that defines only three things:",
+"Elements that are homogeneous: \u0643\u0644\u0647\u0627 \u0646\u0641\u0633 \u0627\u0644\u0646\u0648\u0639 \u0648\u0646\u0641\u0633 \u0627\u0644\u062d\u062c\u0645\u060c \u0639\u0634\u0627\u0646 \u0627\u0644\u0639\u0646\u0648\u0627\u0646 \u064a\u062a\u062d\u0633\u0628 \u0628\u0645\u0639\u0627\u062f\u0644\u0629.":"Elements that are homogeneous: all of the same type and the same size, so the address can be computed with a formula.",
+"\u0627\u0644\u0625\u062f\u062e\u0627\u0644 \u0648\u0627\u0644\u062d\u0630\u0641 \u0645\u0646 \u0627\u0644\u0646\u0635 \u0628\u064a\u062d\u0631\u0651\u0643\u0648\u0627 \u0639\u0646\u0627\u0635\u0631\u060c \u0641\u062a\u0643\u0644\u0641\u062a\u0647\u0645 O(n) \u0641\u064a \u0623\u0633\u0648\u0623 \u062d\u0627\u0644\u0629.":"Insertion and deletion in the middle move elements, so they cost O(n) in the worst case.",
+"\u0645\u0635\u0641\u0648\u0641\u0629 \u0623\u0639\u062f\u0627\u062f \u0635\u062d\u064a\u062d\u0629 A = [10, 20, 30, 40, 50] \u0628\u062a\u0628\u062f\u0623 \u0639\u0646\u062f \u0639\u0646\u0648\u0627\u0646 1000 \u0648\u062d\u062c\u0645 \u0627\u0644\u0639\u0646\u0635\u0631 4 \u0628\u0627\u064a\u062a:":"An integer array A = [10, 20, 30, 40, 50] starting at address 1000 with element size 4 bytes:",
+"Search: Linear O(n) \u0639\u0644\u0649 \u0623\u064a \u0628\u064a\u0627\u0646\u0627\u062a\u060c \u0648\u062b\u0646\u0627\u0626\u064a O(log n) \u0644\u0648 \u0645\u062a\u0631\u062a\u0628\u0629.":"Search: linear O(n) on any data, and binary O(log n) if it is sorted.",
+"\u0645\u0635\u0641\u0648\u0641\u0629 A \u0623\u0628\u0639\u0627\u062f\u0647\u0627 2 \u0635\u0641 \u00d7 3 \u0623\u0639\u0645\u062f\u0629:":"An array A with dimensions 2 rows x 3 columns:"
+};
+
+/* whole-node-only keys: bare fragments that must never enter the fragment pass */
+window.__NODEONLY={"و":"and","الـ":"the","خطي":"linear"};
+window.__hybFix=function(root){
+  var doc=window.document, M=window.__HYB||{}, n=0;
+  var els=(root||doc).querySelectorAll('p,li,td,th,div,span,h1,h2,h3,h4,h5,summary,button,b,strong,em');
+  for(var i=0;i<els.length;i++){
+    var e=els[i];
+    if(e.querySelector&&e.querySelector('.en')) continue;
+    if(e.closest&&e.closest('.en')) continue;
+    if(e.closest&&e.closest('.ar')) continue;
+    var t=(e.textContent||'').trim();
+    var en=M[t]||(window.__NODEONLY&&window.__NODEONLY[t]);
+    if(!en) continue;
+    var inner=e.innerHTML;
+    if(/class="en"/.test(inner)||/class=en/.test(inner)) continue;
+    var esc=String(en).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    e.innerHTML='<span class="ar">'+inner+'</span><span class="en">'+esc+'</span>';
+    e.setAttribute('data-hyb','1'); n++;
+  }
+  return n;
+};
+
+/* per-text-node exact pass: the ch-02 .expl map is keyed on text nodes, not blocks, because the
+   sentences are split by inline <b> runs. A node whose whole text is a key is replaced by the
+   file's own .ar/.en pair, so the Arabic half stays byte-identical and still shows in Arabic mode. */
+window.__txExact=function(root){
+  if(window.__txBusy) return 0; window.__txBusy=1;
+  try{
+  var doc=window.document, M=window.__LABEN||{}, n=0;
+  var base=root||doc.body; if(!base) return 0;
+  var w=doc.createTreeWalker(base,NodeFilter.SHOW_TEXT,null); var nodes=[], t;
+  while(t=w.nextNode()) nodes.push(t);
+  for(var i=0;i<nodes.length;i++){
+    var node=nodes[i]; var pe=node.parentElement;
+    if(!pe) continue;
+    var tn=pe.tagName; if(tn==='SCRIPT'||tn==='STYLE'||tn==='TEXTAREA') continue;
+    var insideEN=!!(pe.closest&&pe.closest('.en'));
+    if(!insideEN && pe.closest&&pe.closest('.ar')) continue;
+    var raw=node.nodeValue; if(!raw) continue;
+    var key=raw.trim(); if(!key) continue;
+    if(!/[\u0600-\u06FF]/.test(key)) continue;
+    var en=M[key];
+    if(!en||typeof en!=='string'){ try{ var q3=window.__MAP3&&window.__MAP3[key]; if(typeof q3==='string'&&q3) en=q3; }catch(e){} }
+    if((!en||typeof en!=='string')&&typeof window.__LOOK==='function'){ try{ var l3=window.__LOOK(key); if(l3) en=l3; }catch(e){} }
+    if((!en||typeof en!=='string')&&window.__TRT){ try{ var t3=window.__TRT(key); if(t3) en=t3; }catch(e){} }
+    if(!en||typeof en!=='string') continue;
+    if(en===key||/[\u0600-\u06FF]/.test(en)) continue;
+    var at=raw.indexOf(key); if(at<0) continue;
+    if(insideEN){ node.nodeValue=raw.slice(0,at)+en+raw.slice(at+key.length); n++; continue; }
+    var lead=raw.slice(0,at), trail=raw.slice(at+key.length);
+    var frag=doc.createDocumentFragment();
+    if(lead) frag.appendChild(doc.createTextNode(lead));
+    var sa=doc.createElement('span'); sa.className='ar'; sa.textContent=key;
+    var se=doc.createElement('span'); se.className='en'; se.textContent=en;
+    frag.appendChild(sa); frag.appendChild(se);
+    if(trail) frag.appendChild(doc.createTextNode(trail));
+    node.parentNode.replaceChild(frag,node); n++;
+  }
+  }finally{ window.__txBusy=0; }
+  return n;
+};
+
+/* Arabic mode must show Arabic only: hide every English half, wherever it was injected */
+(function(){ try{
+  var st=document.createElement('style'); st.id='__arlock';
+  st.textContent='html[data-lang="ar"] .en{display:none!important}'
+                +'html:not([data-lang="en"]) .en{display:none!important}'
+                +'html[data-lang="en"] .ar{display:none!important}';
+  document.head.appendChild(st);
+}catch(e){} })();
+/* template matcher; the map and templates themselves are injected at body start */
+window.__TRT=function(text){
+  if(text==null) return null;
+  var raw=String(text), L=window.__TPL||[]; var cands=[raw]; var trimmed=raw.trim(); if(trimmed!==raw) cands.push(trimmed);
+  for(var ci=0;ci<cands.length;ci++){ var t=cands[ci];
+  for(var i=0;i<L.length;i++){
+    var e=L[i]; if(!e||!e.en) continue;
+    var src=e.ar.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    var parts=src.split(/\\\{\d+\\\}/);
+    if(parts.length<2) continue;
+    var re=new RegExp('^'+parts.join('(.+?)')+'$');
+    var m=t.match(re);
+    if(m){ var out=e.en; for(var k=1;k<m.length;k++){ var capEn=m[k]; try{ if(window.__MAP3&&window.__MAP3[capEn]) capEn=window.__MAP3[capEn]; }catch(e2){} out=out.split('{'+k+'}').join(capEn); } return out; }
+  }
+  }
+  return null;
+};
+
+
+/* ---- boot ---- */
+document.addEventListener('click',function(e){
+  var b=e.target&&e.target.closest?e.target.closest('[data-go]'):null;
+  if(!b)return;go(b.getAttribute('data-go'));
+},true);
+window.addEventListener('hashchange',route);
+route();
+/* mini-lab engine (data-ds12) must build whenever a page arrives, not only at load */
+(function(){
+  var t=null;
+  function pump(){t=null;if(window.__DS12_BUILD__)try{window.__DS12_BUILD__();}catch(e){}}
+  function queue(){if(t)return;t=setTimeout(pump,60);}
+  try{new MutationObserver(queue).observe(document.body,{childList:true,subtree:true});}catch(e){}
+  setInterval(pump,1500);
+})();
+/* every page mount re-runs the renderers whose state is computed from the question bank,
+   so a page opened after browsing is never left with the placeholder zeros from its markup */
+window.__onMount=function(id){
+  if(id==='quiz'&&window.__quizRender){try{window.__quizRender();}catch(e){console.error('quiz render failed:',e&&e.message);}}
+  if(window.__buildTrackers){try{window.__buildTrackers();}catch(e){}}
+  if(window.__DS12_BUILD__){try{window.__DS12_BUILD__();}catch(e){}}
+};
+
+</script>
+
+<script>
+(function(){
+  function fill(){
+    var c=window.SP_COUNTS; if(!c) return;
+    var map={ 'sp-chapters':c.chapters, 'sp-questions':c.questions, 'sp-ideas':c.ideas, 'sp-motion':c.motion };
+    for(var id in map){ var el=document.getElementById(id); if(el && map[id]!=null) el.textContent=map[id]; }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', fill); else fill();
+  window.addEventListener('load', fill);
+})();
+</script>
+<script src="data/bank.js"></script>
+<script src="data/sp_quiz.js"></script>
+</body></html>
