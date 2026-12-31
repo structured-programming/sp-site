@@ -2947,13 +2947,3 @@ pre, pre code, code, kbd, samp,
 
 /* the English definition inside a glossary row is a full LTR sentence */
 .gloss-def { display: inline; text-align: left; }
-
-/* --- LTR isolation inside Arabic (RTL) sentences -------------------------
-   Latin tokens, English halves and code inherit the paragraph's rtl
-   direction and get reordered on screen ("bit8-", ";input"). Give every
-   Latin unit its own LTR isolate. */
-.en, .seq, .mono, .ltr, code, bdi, kbd, samp, .gloss-def, .gloss-en, [lang="en"] {
-  direction: ltr;
-  unicode-bidi: isolate;
-}
-.gloss-def { display: inline; text-align: left; }
