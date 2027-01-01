@@ -76,7 +76,7 @@ html[data-lang=en] .box .lbl{direction:ltr}
 .rail .ico:hover{background:var(--chip);color:var(--ink)}
 .rail .ico.on{background:var(--accent-soft);border-color:var(--hairline);color:var(--accent-ink)}
 .rail .grow{flex:1 1 auto}
-.toggles{position:fixed;top:0;inset-inline-start:66px;inset-inline-end:0;z-index:60;display:flex;gap:8px;padding:8px 16px;
+.toggles{position:fixed;top:0;inset-inline-start:calc(66px + 12px);inset-inline-end:0;z-index:60;display:flex;gap:8px;padding:8px 16px;
   justify-content:flex-end;border-radius:0;background:var(--surface);
   border:0;border-bottom:1px solid var(--hairline);box-shadow:var(--shadow);
   transition:transform .18s ease}
@@ -383,7 +383,7 @@ tr:last-child td{border-bottom:0}td{color:var(--ink2)}
   .wrap{padding:58px 16px 0}
   .rail{flex:0 0 52px}.rail .logo{width:34px;height:34px}
   .rail .dot{width:29px;height:29px;font-size:11px}.rail .ico{width:29px;height:29px;font-size:13px}
-  .chead{padding:20px 18px}.toggles{top:8px;inset-inline-start:52px;inset-inline-end:8px}
+  .chead{padding:20px 18px}.toggles{top:8px;inset-inline-start:calc(52px + 12px);inset-inline-end:8px}
 }
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
 @media(max-width:640px){
@@ -3081,3 +3081,19 @@ html[data-lang=en] .ch-mcq .rev-lvl{display:none}
 .ch-mcq .rv-no{color:#c62828}
 .ch-mcq .rv-exp{color:var(--ink2);line-height:1.7;text-align:left}
 @media(max-width:640px){.ch-mcq .rv-stem{font-size:14px}.ch-mcq .rev-tbl{font-size:11px}}
+
+/* A section question shows the question; its answer waits behind one tap and stays open once tapped.
+   The question itself is never folded: only the answer block is held back. */
+.page[id^="page-ch-"] details.q-item .q-answer{display:none}
+.page[id^="page-ch-"] details.q-item.revealed .q-answer{display:block}
+.q-reveal{display:inline-flex;align-items:center;gap:7px;margin:0 18px 16px;padding:7px 16px;border:1.5px solid var(--accent);
+  background:transparent;border-radius:999px;font:inherit;font-size:13.5px;color:var(--accent-ink);cursor:pointer}
+.q-reveal:hover{background:rgba(214,51,108,.08)}
+.q-reveal::before{content:"▾";font-size:11px}
+
+/* the restored chapter review block uses the review page's own table look: monospace, its own box,
+   and it scrolls sideways on a phone instead of wrapping cell by cell */
+.ch-review .rev-tbl{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;line-height:1.5;background:var(--sunk);border:1px solid var(--hairline);border-radius:10px;padding:10px 12px;overflow-x:auto;margin:10px 0;text-align:left;font-variant-ligatures:none}
+@media(max-width:640px){.ch-review .rev-tbl{font-size:11px}}
+.ch-review .rev-sec h3{font-size:15.5px;margin:18px 0 8px;line-height:1.6}
+.ch-review .rev-p{font-size:14.5px;line-height:1.85;margin:8px 0}
