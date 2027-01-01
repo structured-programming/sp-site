@@ -2208,12 +2208,42 @@ window.__onMount=function(id){
     });
   }
   function label(){ return document.documentElement.getAttribute('data-lang')==='en'?'Interactive questions on this chapter':'أسئلة تفاعلية على الفصل'; }
+  function reviewLabel(){ return document.documentElement.getAttribute('data-lang')==='en'?'Chapter review':'مراجعة الفصل'; }
+  function answerLabel(){ return document.documentElement.getAttribute('data-lang')==='en'?'Answer':'الإجابة'; }
+  /* the section questions: question open, answer behind one tap, and it stays open once tapped */
+  function wireAnswers(){
+    var items=document.querySelectorAll('.page[id^="page-ch-"] details.q-item');
+    for(var i=0;i<items.length;i++){
+      var it=items[i]; if(it.getAttribute('data-ans-wired')) continue;
+      it.setAttribute('data-ans-wired','1');
+      var ans=it.querySelector('.q-answer'); if(!ans) continue;
+      var b=document.createElement('button');
+      b.type='button'; b.className='q-reveal'; b.textContent=answerLabel();
+      b.addEventListener('click',function(ev){
+        ev.preventDefault(); ev.stopPropagation();
+        var d=this.closest('details.q-item'); if(!d) return;
+        d.classList.add('revealed');
+        if(!d.open) d.open=true;
+        this.parentNode.removeChild(this);
+      });
+      ans.parentNode.insertBefore(b,ans);
+    }
+  }
+  function relabelAnswers(){
+    var L=answerLabel(), bs=document.querySelectorAll('.q-reveal');
+    for(var i=0;i<bs.length;i++) bs[i].textContent=L;
+  }
   function relabel(){
     var L=label();
+    relabelAnswers();
     var ss=document.querySelectorAll('section.ch-mcq>details>summary');
     for(var i=0;i<ss.length;i++){ var s=ss[i]; if(s.textContent.indexOf('أسئلة')>=0||s.textContent.indexOf('Interactive questions')>=0) s.textContent=L; }
+    var rv=document.querySelectorAll('section.ch-review>details>summary');
+    var RL=reviewLabel();
+    for(var k=0;k<rv.length;k++){ var t=rv[k].textContent; if(t.indexOf('مراجعة الفصل')>=0||t.indexOf('Chapter review')>=0) rv[k].textContent=RL; }
     var nav=document.querySelectorAll('.ch-index a,.ch-index button,.ch-index li');
-    for(var j=0;j<nav.length;j++){ var n=nav[j]; if(n.textContent.indexOf('أسئلة تفاعلية')>=0||n.textContent.indexOf('Interactive questions')>=0) n.textContent=L; }
+    for(var j=0;j<nav.length;j++){ var n=nav[j]; if(n.textContent.indexOf('أسئلة تفاعلية')>=0||n.textContent.indexOf('Interactive questions')>=0) n.textContent=L;
+      else if(n.textContent.indexOf('مراجعة الفصل')>=0||n.textContent.indexOf('Chapter review')>=0) n.textContent=RL; }
   }
   document.addEventListener('click',function(e){
     var b=e.target.closest?e.target.closest('.tg[data-lang]'):null;
@@ -2228,12 +2258,26 @@ window.__onMount=function(id){
     sec.className='topic ch-mcq'; sec.id='ch-mcq-'+id;
     sec.innerHTML='<details class="expl" open><summary>'+label()+'</summary>'+
                   '<div class="expl-body">'+q.markup+'</div></details>';
-    var anchor=page.querySelector('details.sec-qs');
-    if(anchor&&anchor.parentNode) anchor.parentNode.insertBefore(sec,anchor); else page.appendChild(sec);
+    /* the questions come first, right under the chapter header, so a student meets them before the
+       explanation rather than after it. The open-ended section questions stay where they are. */
+    var head=page.querySelector('header.chead');
+    if(head&&head.parentNode) head.parentNode.insertBefore(sec,head.nextSibling); else page.insertBefore(sec,page.firstChild);
     wire(sec);
     window.__CHMCQ=(window.__CHMCQ||0)+1;
+    /* the chapter's review prose and tables belong to the chapter and stay where they were, at the end
+       of the explanation and before the section questions: the block above carries questions only. */
+    if(q.prose){
+      var rev=document.createElement('section');
+      rev.className='topic ch-review'; rev.id='ch-review-'+id;
+      rev.innerHTML='<details class="expl" open><summary>'+reviewLabel()+'</summary>'+
+                    '<div class="expl-body">'+q.prose+'</div></details>';
+      var anchor=page.querySelector('details.sec-qs');
+      if(anchor&&anchor.parentNode) anchor.parentNode.insertBefore(rev,anchor); else page.appendChild(rev);
+      window.__CHREV=(window.__CHREV||0)+1;
+    }
   }
   function tick(){
+    wireAnswers();
     var page=document.querySelector('.page.on[id^="page-ch-"]'); if(!page) return;
     var m=page.id.match(/page-ch-(\d\d)/); if(!m) return;
     var id=m[1];
