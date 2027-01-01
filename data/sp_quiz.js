@@ -99,13 +99,15 @@
     // the drill names where its questions come from and how many there are, so the count on the page
     // is the bank's own count and not a number written by hand into the text.
     var n = bank().length, take = Math.min(10, n);
+    // the number has to name what it counts: this is the exam-question bank, not every question on
+    // the site, and the home page prints the site total a minute earlier.
     mount(document.getElementById('quiz-setup'), {
-      ar: 'اختبار قصير: ' + take + ' أسئلة من بنك الموقع اللي فيه ' + n + ' سؤال، تقيّم نفسك بعد كل إجابة.',
-      en: 'A short drill: ' + take + ' questions from the site bank of ' + n + ', self-scored as you go.'
+      ar: 'اختبار قصير: ' + take + ' أسئلة من أسئلة الامتحانات اللي في الموقع، وعددها ' + n + ' سؤال، تقيّم نفسك بعد كل إجابة.',
+      en: 'A short drill: ' + take + ' questions from the exam-question bank on the site, which holds ' + n + ', self-scored as you go.'
     });
     mount(document.getElementById('sim-box'), {
-      ar: 'محاكاة قصيرة: ' + take + ' أسئلة عشوائية من بنك الموقع اللي فيه ' + n + ' سؤال، تقيّم نفسك بعد كل إجابة.',
-      en: 'A short simulation: ' + take + ' random questions from the site bank of ' + n + ', self-scored as you go.'
+      ar: 'محاكاة قصيرة: ' + take + ' أسئلة عشوائية من أسئلة الامتحانات اللي في الموقع، وعددها ' + n + ' سؤال، تقيّم نفسك بعد كل إجابة.',
+      en: 'A short simulation: ' + take + ' random questions from the exam-question bank on the site, which holds ' + n + ', self-scored as you go.'
     });
   }
   /* the engine renders a page's markup on navigation, so mount after every go() */
